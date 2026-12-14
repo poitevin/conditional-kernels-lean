@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite the version of the Lean verification that you used."
+type: software
+title: "Independence and canonical bases in atomless Nakano lattices — Lean verification"
+authors:
+  - family-names: Poitevin
+    given-names: Pedro
+version: "0.1.0"
+license: Apache-2.0
+repository-code: "https://github.com/poitevin/conditional-kernels-lean"
+url: "https://github.com/poitevin/conditional-kernels-lean/releases/tag/v0.1.0"
+keywords:
+  - Lean
+  - Nakano lattices
+  - continuous logic
+  - independence
+  - canonical bases

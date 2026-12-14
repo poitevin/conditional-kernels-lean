@@ -1,0 +1,60 @@
+import ConditionalKernelsPaper
+import Lean.Elab.Command
+import Lean.Util.CollectAxioms
+
+open Lean Elab Command
+set_option maxHeartbeats 0
+set_option maxRecDepth 100000
+run_cmd do
+  let env ← getEnv
+  let modules := env.header.moduleNames
+  if modules.contains `Mathlib then throwError "Umbrella Mathlib import"
+  let checks : Array (Name × Name) := #[
+ROWS
+  ]
+  for (decl, owner) in checks do
+    let some i := env.getModuleIdxFor? decl | throwError "Missing {decl}"
+    unless modules[i.toNat]! == owner do throwError "Wrong module for {decl}"
+  let visit : CollectAxioms.M Unit := do
+    for (decl, _) in checks do CollectAxioms.collect decl
+  let (_, deps) := (visit.run env).run {}
+  for ax in deps.axioms do
+    unless [``propext, ``Quot.sound, ``Classical.choice].contains ax do
+      throwError "Unexpected axiom {ax}"
+  let mut represented := #[]
+  let mut standard := #[]
+  for n in deps.visited.toList do
+    let some i := env.getModuleIdxFor? n | continue
+    let owner := modules[i.toNat]!
+    let s := n.toString.toLower
+    if s.contains "standardnakanostructure" then standard := standard.push n
+    if owner.toString.contains "BooleanStone" || owner == `NakanoLattices.Reconstruction.StonePresentation ||
+        ["booleanstone", "loomis", "sikorski", "booleannakanodata", "representedsigmabooleanevaluation",
+         "intrinsicscalarrepresentation", "coordinatemodelrepresentation",
+         "modelglobalnakanorepresentation", "modelcanonicalnakanoisomorphism",
+         "measuretheory.condexp", "measuretheory.condlexp", "measuretheory.condl1",
+         "axioms2.finite_standard_models", "exists_finiterelativeproduct", "concreteanchoredkernel"].any
+           (fun part => s.contains part) then
+      represented := represented.push n
+  -- Explicit models used in the examples and the positive generator criterion.
+  let standardExamples : Array Name := #[
+    `ConditionalKernelsNondividing.fairBitBadAnchorName_not_definable,
+    `ConditionalKernelsNondividing.fairBitCoordinates_oneProfile_eq,
+    `ConditionalKernelsNondividing.fairBitResidual_supported_and_residual,
+    `ConditionalKernelsNondividing.norm_fairBitResidualBaseName,
+    `ConditionalKernelsNondividing.paper_residual_joint,
+    `ConditionalKernelsNondividing.paper_residual_marginals,
+    `NakanoLattices.BooleanNakanoSpace.positiveGeneratorBallEmbedding_isElementary_iff,
+    `NakanoLattices.NormalizedLebesgueProduct.imageCylinderDefinableBase_models_iff
+  ]
+  -- Share only traversals that encountered neither category.
+  let mut clean : CollectAxioms.State := {}
+  for (decl, _) in checks do
+    let (_, trace) := ((CollectAxioms.collect decl).run env).run clean
+    if let some hit := represented.find? (fun n => trace.visited.contains n) then
+      throwError "Representation {decl} via {hit}"
+    else if let some hit := standard.find? (fun n => trace.visited.contains n) then
+      unless standardExamples.contains decl do throwError "Unexpected standard model in {decl} via {hit}"
+      logInfo m!"Standard model {decl} via {hit}"
+    else clean := trace
+  logInfo m!"Checked {checks.size} declarations and owners, axioms {deps.axioms}"

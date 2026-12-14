@@ -1,0 +1,2476 @@
+{
+  "paper": "Independence and canonical bases in atomless Nakano lattices",
+  "sha256": {
+    "main.tex": "39098474ab3c2c71fca56dca141ba105882e0d234d5d08478ebf160215ef2312",
+    "macros.tex": "aedc04258eb3ce8bbdc344a6ed6294d0ac94d971d778d3c44cd24ac1d127d261",
+    "sections/arbitrary_sets.tex": "0d9eb0cc03a6377a45d06bbc235f06e6fa2c636b06044d26ee3e5811bb1574c8",
+    "sections/canonical_bases.tex": "db4e04889a6799bfaf4dee99f15f7106941fe89fe87e155b9fb435e21d244790",
+    "sections/conditional_kernels.tex": "aec4a2f683bea4611d535670e192c5d6a82b76c08db83bc74e66e7b5360745ea",
+    "sections/conditioning.tex": "6659457d22a7f58b21fbf0c36932a3f33272f2a933cf39871ed361a3ddc530ca",
+    "sections/geometric_extensions.tex": "7b0711b6ccf000e1a265f1362cc430dd1c5a5b2c9d181776f0abdd86907cfe45",
+    "sections/imaginaries.tex": "811df8962997342f894f79f1c9403d962a50931a821b05e2b8bf33ccb555b04b",
+    "sections/introduction.tex": "f165fb47aba5ec2779672730bd544c28ef760b4efb387f1f7470a364de6dfc69",
+    "sections/nondividing.tex": "bace26243430c4cfe06b87a79a50516e27da123d26175b59376fa31d1f87c1a3",
+    "sections/projective_closure.tex": "437768d0de1a7093eca507b7e81cfb4a0804c65b2e0b31a4bed26e4deb4b8427",
+    "sections/scalar_calculus.tex": "3bb48f2a0a9451513b231389aa2549810f75f1a75c0a4e92c76032914ec624c3",
+    "sections/scalar_descent.tex": "b34d6a5b82d752bacde7e124f5704839fa880df6bc5d674cea593a0251678ae6"
+  },
+  "arxiv_sha256": {
+    "main.tex": "98887902f31c6255c8cb0a853b6654750cf887364ac2ddfb72bac23feabe8cad",
+    "main.bbl": "f39819fb3b4cda114a8b75756653285a027f448ecc76c02bac64326273143d1c",
+    "latex/author.tex": "3fb80b74d927b950af15752bad4ae004adbf9a8df2c9bcb76b5c6078b08a380e",
+    "latex/preamble.tex": "f44d71ae10cd970b26fad09bdf1479cd32522e6375d223ea87516d366dce076f"
+  },
+  "items": [
+    {
+      "number": "1.1",
+      "kind": "Example",
+      "title": "An exponent cut",
+      "label": "ex:exponent-cut",
+      "decls": [
+        {
+          "module": "ConditionalKernelsPaper.Opening",
+          "name": "NakanoLattices.BooleanNakanoSpace.generated_nonnegative_singleton_eq_span"
+        },
+        {
+          "module": "NakanoLattices.ParameterBands.PositiveGeneratorExponent",
+          "name": "NakanoLattices.BooleanNakanoSpace.mem_supportRatioAlgebra_singleton_iff_exponentEvent"
+        },
+        {
+          "module": "ConditionalKernelsPaper.Opening",
+          "name": "NakanoLattices.BooleanNakanoSpace.paper_exponent_component"
+        }
+      ],
+      "source": "sections/introduction.tex#L28"
+    },
+    {
+      "number": "1.2",
+      "kind": "Example",
+      "title": "Weighted Bernoulli law",
+      "label": "ex:weighted-bernoulli",
+      "decls": [
+        {
+          "module": "NakanoLattices.Conditioning.ConditionalIndicatorLaw",
+          "name": "NakanoLattices.booleanIndicator_normalizedEventDistribution_eq_bernoulli"
+        },
+        {
+          "module": "NakanoLattices.Conditioning.ConditionalIndicatorLaw",
+          "name": "NakanoLattices.booleanEventProbability_cut_on_atom"
+        },
+        {
+          "module": "ConditionalKernelsPaper.Opening",
+          "name": "NakanoLattices.BooleanNakanoSpace.paper_bernoulli"
+        },
+        {
+          "module": "ConditionalKernelsPaper.Bernoulli",
+          "name": "NakanoLattices.paper_indicator_law"
+        },
+        {
+          "module": "ConditionalKernelsPaper.ConstantBernoulli",
+          "name": "NakanoLattices.BooleanNakanoSpace.constant_component_probability"
+        }
+      ],
+      "source": "sections/introduction.tex#L52"
+    },
+    {
+      "number": "1.3",
+      "kind": "Theorem",
+      "title": "Nondividing in atomless Nakano lattices",
+      "label": "thm:intro-main",
+      "decls": [
+        {
+          "module": "ConditionalKernelsPaper.Nondividing",
+          "name": "ConditionalKernelsPaper.nondividing"
+        }
+      ],
+      "source": "sections/introduction.tex#L80"
+    },
+    {
+      "number": "2.1",
+      "kind": "Definition",
+      "title": "The Nakano lattice",
+      "label": "def:nakano-algebra",
+      "decls": [
+        {
+          "module": "NakanoLattices.MeasureAlgebras.BooleanNakanoNormedLattice",
+          "name": "NakanoLattices.BooleanNakanoSpace"
+        },
+        {
+          "module": "NakanoLattices.MeasureAlgebras.BooleanNakanoModular",
+          "name": "NakanoLattices.booleanNakanoModular"
+        },
+        {
+          "module": "NakanoLattices.MeasureAlgebras.BooleanNakanoNormedLattice",
+          "name": "NakanoLattices.BooleanNakanoSpace.norm_eq_gauge"
+        },
+        {
+          "module": "NakanoFoundations.EssentialRange",
+          "name": "NakanoLattices.sigmaBooleanEssentialRange"
+        }
+      ],
+      "source": "sections/scalar_calculus.tex#L87"
+    },
+    {
+      "number": "2.2",
+      "kind": "Proposition",
+      "title": "Completeness for the Luxemburg norm",
+      "label": "prop:nakano-representation",
+      "decls": [
+        {
+          "module": "NakanoLattices.MeasureAlgebras.BooleanNakanoCompleteness",
+          "name": "NakanoLattices.BooleanNakanoSpace.mass_integer_cut_le"
+        },
+        {
+          "module": "NakanoLattices.MeasureAlgebras.BooleanNakanoCompleteness",
+          "name": "NakanoLattices.BooleanNakanoSpace.exists_isLUB_norm_le_one"
+        },
+        {
+          "module": "NakanoLattices.MeasureAlgebras.BooleanNakanoCompleteness",
+          "name": "NakanoLattices.BooleanNakanoSpace.exists_tendsto_sum_of_summable_norm"
+        },
+        {
+          "module": "NakanoLattices.MeasureAlgebras.BooleanNakanoGauge",
+          "name": "NakanoLattices.booleanNakanoModular_scale_bounds"
+        },
+        {
+          "module": "ConditionalKernelsPaper.Scalar",
+          "name": "NakanoLattices.paper_complete"
+        }
+      ],
+      "source": "sections/scalar_calculus.tex#L108"
+    },
+    {
+      "number": "2.3",
+      "kind": "Lemma",
+      "title": "Homogeneous term evaluation",
+      "label": "lem:term-evaluation",
+      "decls": [
+        {
+          "module": "NakanoLattices.ConditionalLaws.TermRatioModular",
+          "name": "NakanoLattices.BooleanNakanoSpace.scalar_termRealize_coordinate"
+        },
+        {
+          "module": "NakanoLattices.ConditionalLaws.TermRatioModular",
+          "name": "NakanoLattices.BooleanNakanoSpace.supportRatio_termRealize"
+        },
+        {
+          "module": "ConditionalKernelsNondividing.TermRealizers",
+          "name": "ConditionalKernelsNondividing.continuous_termRealizer"
+        },
+        {
+          "module": "ConditionalKernelsNondividing.TermRealizers",
+          "name": "ConditionalKernelsNondividing.termRealizer_smul"
+        },
+        {
+          "module": "ConditionalKernelsPaper.Terms",
+          "name": "NakanoLattices.BooleanNakanoSpace.paper_term_power"
+        }
+      ],
+      "source": "sections/scalar_calculus.tex#L346"
+    },
+    {
+      "number": "2.4",
+      "kind": "Lemma",
+      "title": "Recovering types from modulars",
+      "label": "lem:modular-types",
+      "decls": [
+        {
+          "module": "ConditionalKernelsNondividing.DyadicModularNorm",
+          "name": "ConditionalKernelsNondividing.sSup_positiveDyadic_sublevels"
+        },
+        {
+          "module": "NakanoLattices.MeasureAlgebras.BooleanNakanoNormedLattice",
+          "name": "NakanoLattices.BooleanNakanoSpace.norm_le_one_iff_modular_le_one"
+        },
+        {
+          "module": "NakanoLattices.Signatures.QuantifierFreeTerms",
+          "name": "NakanoLattices.modularLatticeStructure_term_modular_eq_of_dyadic"
+        },
+        {
+          "module": "NakanoLattices.ParameterBands.BandDisjointType",
+          "name": "NakanoLattices.BooleanNakanoSpace.originalBallStructure_quantifierFree_eq_iff_termModular_eq"
+        },
+        {
+          "module": "NakanoLattices.QuantifierElimination.CompactQuantifierElimination",
+          "name": "NakanoLattices.atomlessCompact_hasUniformQuantifierElimination"
+        },
+        {
+          "module": "ConditionalKernelsPaper.Terms",
+          "name": "NakanoLattices.BooleanNakanoSpace.paper_type_of_dyadic_modulars"
+        },
+        {
+          "module": "ConditionalKernelsPaper.Terms",
+          "name": "NakanoLattices.BooleanNakanoSpace.paper_dyadic_norm"
+        }
+      ],
+      "source": "sections/scalar_calculus.tex#L361"
+    },
+    {
+      "number": "3.1",
+      "kind": "Definition",
+      "title": "Conditional expectation",
+      "label": "def:conditional-expectation",
+      "decls": [
+        {
+          "module": "NakanoLattices.Conditioning.ConditionalExpectation",
+          "name": "NakanoLattices.existsUnique_booleanConditionalExpectation"
+        },
+        {
+          "module": "NakanoLattices.Conditioning.ConditionalExpectation",
+          "name": "NakanoLattices.exists_booleanConditioningPositiveDensity"
+        }
+      ],
+      "source": "sections/conditioning.tex#L27"
+    },
+    {
+      "number": "3.2",
+      "kind": "Lemma",
+      "title": "Expectation rules",
+      "label": "lem:ce-properties",
+      "decls": [
+        {
+          "module": "NakanoLattices.Conditioning.ConditionalExpectationRules",
+          "name": "NakanoLattices.booleanConditionalExpectation_pullout"
+        },
+        {
+          "module": "NakanoLattices.Conditioning.ConditionalExpectationRules",
+          "name": "NakanoLattices.booleanConditionalExpectation_tower"
+        },
+        {
+          "module": "NakanoLattices.Conditioning.ConditionalExpectationOrderLimits",
+          "name": "NakanoLattices.booleanConditionalExpectation_antitone_isGLB"
+        },
+        {
+          "module": "NakanoLattices.Conditioning.ConditionalExpectationOrderLimits",
+          "name": "NakanoLattices.booleanConditionalExpectation_monotone_isLUB"
+        },
+        {
+          "module": "NakanoLattices.Conditioning.ConditionalExpectation",
+          "name": "NakanoLattices.booleanConditionalExpectation_spec"
+        },
+        {
+          "module": "NakanoLattices.Conditioning.ConditionalExpectation",
+          "name": "NakanoLattices.booleanConditionalExpectation_unique"
+        },
+        {
+          "module": "NakanoLattices.Conditioning.ConditionalExpectationRules",
+          "name": "NakanoLattices.booleanConditionalExpectation_add"
+        },
+        {
+          "module": "NakanoLattices.Conditioning.ConditionalExpectationRules",
+          "name": "NakanoLattices.booleanConditionalExpectation_smul"
+        },
+        {
+          "module": "NakanoLattices.Conditioning.ConditionalExpectationRules",
+          "name": "NakanoLattices.booleanConditionalExpectation_fix"
+        },
+        {
+          "module": "NakanoLattices.Conditioning.ConditionalExpectationRules",
+          "name": "NakanoLattices.booleanConditionalExpectation_mono"
+        }
+      ],
+      "source": "sections/conditioning.tex#L45"
+    },
+    {
+      "number": "3.3",
+      "kind": "Proposition",
+      "title": "Density and transport",
+      "label": "prop:ce-change-transport",
+      "decls": [
+        {
+          "module": "NakanoLattices.Conditioning.ConditionalExpectationDensity",
+          "name": "NakanoLattices.booleanConditionalExpectation_withDensity"
+        },
+        {
+          "module": "NakanoLattices.Conditioning.ConditionalExpectationTransport",
+          "name": "NakanoLattices.booleanConditionalExpectation_transport"
+        },
+        {
+          "module": "NakanoLattices.Conditioning.ConditionalExpectationTransport",
+          "name": "NakanoLattices.IsCountableSupClosed.map_orderIso"
+        }
+      ],
+      "source": "sections/conditioning.tex#L72"
+    },
+    {
+      "number": "3.4",
+      "kind": "Definition",
+      "title": "Distribution as a test map",
+      "label": "def:abstract-distribution",
+      "decls": [
+        {
+          "module": "NakanoLattices.Conditioning.ConditionalDistribution",
+          "name": "NakanoLattices.booleanConditionalLaw"
+        },
+        {
+          "module": "NakanoLattices.Conditioning.ConditionalDistribution",
+          "name": "NakanoLattices.booleanConditionalLawIndicator_eventIntegral"
+        }
+      ],
+      "source": "sections/conditioning.tex#L112"
+    },
+    {
+      "number": "3.5",
+      "kind": "Lemma",
+      "title": "Measurable arguments",
+      "label": "lem:measurable-arguments",
+      "decls": [
+        {
+          "module": "NakanoLattices.Conditioning.ConditionalDistributionArguments",
+          "name": "NakanoLattices.pairedEventDistribution_eq_of_sameConditionalLaw"
+        },
+        {
+          "module": "NakanoLattices.Conditioning.ConditionalDistributionArguments",
+          "name": "NakanoLattices.booleanConditionalExpectation_eq_of_sameConditionalLaw"
+        },
+        {
+          "module": "ConditionalKernelsPaper.Signed",
+          "name": "NakanoLattices.paper_signedEventIntegral"
+        },
+        {
+          "module": "NakanoLattices.Conditioning.ConditionalDistributionArguments",
+          "name": "NakanoLattices.booleanPositiveEventIntegral_eq_of_sameConditionalLaw"
+        }
+      ],
+      "source": "sections/conditioning.tex#L131"
+    },
+    {
+      "number": "3.6",
+      "kind": "Proposition",
+      "title": "Two powers recover the exponent",
+      "label": "prop:single-power",
+      "decls": [
+        {
+          "module": "NakanoLattices.Conditioning.ConditionalScaleMeasurability",
+          "name": "NakanoLattices.booleanConditionalScale_eq_of_twoScales"
+        },
+        {
+          "module": "NakanoLattices.Conditioning.ConditionalScaleMeasurability",
+          "name": "NakanoLattices.booleanConditionalScale_measurable_iff_twoScales"
+        }
+      ],
+      "source": "sections/conditioning.tex#L165"
+    },
+    {
+      "number": "3.7",
+      "kind": "Lemma",
+      "title": "Lower quantiles",
+      "label": "lem:quantiles",
+      "decls": [
+        {
+          "module": "NakanoLattices.Conditioning.ConditionalLowerQuantiles",
+          "name": "NakanoLattices.booleanConditionalCDF_realCut_eq_iSup_quantileCuts"
+        },
+        {
+          "module": "NakanoLattices.Conditioning.ConditionalQuantileDivision",
+          "name": "NakanoLattices.booleanConditionalLowerQuantile_div"
+        },
+        {
+          "module": "NakanoLattices.Conditioning.ConditionalQuantileMoments",
+          "name": "NakanoLattices.booleanConditionalLowerQuantile_moment"
+        },
+        {
+          "module": "NakanoLattices.Conditioning.ConditionalQuantileEquivariance",
+          "name": "NakanoLattices.booleanConditionalLowerQuantile_transport"
+        },
+        {
+          "module": "NakanoLattices.Conditioning.ConditionalLowerQuantiles",
+          "name": "NakanoLattices.booleanConditionalLowerQuantile_measurable"
+        },
+        {
+          "module": "NakanoLattices.Conditioning.ConditionalLowerQuantiles",
+          "name": "NakanoLattices.booleanConditionalLowerQuantile_compl_cut"
+        },
+        {
+          "module": "NakanoLattices.Conditioning.ConditionalLowerQuantiles",
+          "name": "NakanoLattices.booleanConditionalLowerQuantile_fix"
+        },
+        {
+          "module": "NakanoLattices.Conditioning.ConditionalQuantileEquivariance",
+          "name": "NakanoLattices.booleanConditionalLowerQuantile_mono_input"
+        },
+        {
+          "module": "NakanoLattices.Conditioning.ConditionalQuantileEquivariance",
+          "name": "NakanoLattices.booleanConditionalLowerQuantile_mono_level"
+        },
+        {
+          "module": "NakanoLattices.Conditioning.ConditionalQuantileEquivariance",
+          "name": "NakanoLattices.booleanConditionalLowerQuantile_withDensity"
+        }
+      ],
+      "source": "sections/conditioning.tex#L202"
+    },
+    {
+      "number": "3.8",
+      "kind": "Lemma",
+      "title": "Quantile supports",
+      "label": "lem:quantile-support",
+      "decls": [
+        {
+          "module": "NakanoLattices.Conditioning.ConditionalQuantileSupports",
+          "name": "NakanoLattices.booleanConditionalLowerQuantile_tuple_support"
+        },
+        {
+          "module": "NakanoLattices.Conditioning.ConditionalEventSupport",
+          "name": "NakanoLattices.booleanEventProbability_support_isLeast"
+        },
+        {
+          "module": "NakanoLattices.Conditioning.ConditionalQuantileSupports",
+          "name": "NakanoLattices.booleanConditionalLowerQuantile_iSup_support"
+        }
+      ],
+      "source": "sections/conditioning.tex#L265"
+    },
+    {
+      "number": "3.9",
+      "kind": "Lemma",
+      "title": "Rational projections",
+      "label": "lem:rational-projections",
+      "decls": [
+        {
+          "module": "NakanoFoundations.RationalProjections",
+          "name": "NakanoLattices.finiteMeasure_eq_of_rationalProjection_Iic"
+        }
+      ],
+      "source": "sections/conditioning.tex#L307"
+    },
+    {
+      "number": "3.10",
+      "kind": "Definition",
+      "title": "Conditional independence",
+      "label": "def:conditional-independence",
+      "decls": [
+        {
+          "module": "NakanoLattices.Conditioning.ConditionalIndependence",
+          "name": "NakanoLattices.BooleanConditionalIndependence"
+        }
+      ],
+      "source": "sections/conditioning.tex#L326"
+    },
+    {
+      "number": "3.11",
+      "kind": "Lemma",
+      "title": "Adjoining the tuple",
+      "label": "lem:adjoin-tuple",
+      "decls": [
+        {
+          "module": "NakanoLattices.Conditioning.ConditionalAdjoinTuple",
+          "name": "NakanoLattices.booleanConditionalLawAgreement_iff_adjoinTuple"
+        }
+      ],
+      "source": "sections/conditioning.tex#L335"
+    },
+    {
+      "number": "3.12",
+      "kind": "Proposition",
+      "title": "Independence and equality of laws",
+      "label": "prop:distribution-independence",
+      "decls": [
+        {
+          "module": "NakanoLattices.Conditioning.ConditionalLawIndependence",
+          "name": "NakanoLattices.booleanConditionalLawAgreement_iff_independence"
+        }
+      ],
+      "source": "sections/conditioning.tex#L356"
+    },
+    {
+      "number": "3.13",
+      "kind": "Proposition",
+      "title": "Relative free product",
+      "label": "prop:abstract-relative-product",
+      "decls": [
+        {
+          "module": "ConditionalKernelsPaper.RelativeProduct",
+          "name": "ConditionalKernelsPaper.relativeProduct"
+        },
+        {
+          "module": "ConditionalKernelsPaper.RelativeProduct",
+          "name": "ConditionalKernelsPaper.relativeVariance"
+        }
+      ],
+      "source": "sections/conditioning.tex#L380"
+    },
+    {
+      "number": "3.14",
+      "kind": "Proposition",
+      "title": "Independent copy",
+      "label": "prop:independent-copy",
+      "decls": [
+        {
+          "module": "ConditionalKernelsPaper.RelativeProduct",
+          "name": "ConditionalKernelsPaper.independentCopy"
+        }
+      ],
+      "source": "sections/conditioning.tex#L439"
+    },
+    {
+      "number": "3.15",
+      "kind": "Definition",
+      "title": "Algebra of conditional quantiles",
+      "label": "def:distribution-algebra",
+      "decls": [
+        {
+          "module": "NakanoLattices.Conditioning.ConditionalQuantileAlgebra",
+          "name": "NakanoLattices.booleanConditionalQuantileAlgebra"
+        }
+      ],
+      "source": "sections/conditioning.tex#L471"
+    },
+    {
+      "number": "3.16",
+      "kind": "Theorem",
+      "title": "Least conditioning algebra",
+      "label": "thm:distribution-algebra",
+      "decls": [
+        {
+          "module": "NakanoLattices.Conditioning.ConditionalMinimalLaw",
+          "name": "NakanoLattices.booleanConditionalLawAgreement_iff_quantileAlgebra_le"
+        },
+        {
+          "module": "NakanoLattices.Conditioning.ConditionalMinimalLaw",
+          "name": "NakanoLattices.booleanConditionalQuantileAlgebra_eq_testCutClosure"
+        },
+        {
+          "module": "NakanoLattices.Conditioning.ConditionalMinimalLaw",
+          "name": "NakanoLattices.booleanConditionalQuantileAlgebra_eq_singleQuantileCutClosure"
+        }
+      ],
+      "source": "sections/conditioning.tex#L478"
+    },
+    {
+      "number": "4.1",
+      "kind": "Lemma",
+      "title": "Parameter band",
+      "label": "lem:bands",
+      "decls": [
+        {
+          "module": "NakanoLattices.ParameterBands.Support",
+          "name": "NakanoLattices.BooleanNakanoSpace.generated_disjointComplements"
+        },
+        {
+          "module": "NakanoLattices.ParameterBands.Support",
+          "name": "NakanoLattices.BooleanNakanoSpace.map_parameterProjections"
+        },
+        {
+          "module": "NakanoLattices.ParameterBands.DefinableProjections",
+          "name": "NakanoLattices.BooleanNakanoSpace.parameterProjectionBalls_mem_definableClosure"
+        }
+      ],
+      "source": "sections/projective_closure.tex#L17"
+    },
+    {
+      "number": "4.2",
+      "kind": "Lemma",
+      "title": "Positive sums and a countable subfamily",
+      "label": "lem:positive-sum",
+      "decls": [
+        {
+          "module": "NakanoLattices.MeasureAlgebras.BooleanSupportSum",
+          "name": "NakanoLattices.positiveSupportSum_mem"
+        },
+        {
+          "module": "NakanoLattices.MeasureAlgebras.BooleanSupportSum",
+          "name": "NakanoLattices.booleanScalarSupport_positiveSupportSum"
+        },
+        {
+          "module": "NakanoLattices.MeasureAlgebras.FiniteSigmaJoins",
+          "name": "NakanoLattices.exists_countable_isLUB"
+        },
+        {
+          "module": "ConditionalKernelsPaper.Supports",
+          "name": "NakanoLattices.BooleanNakanoSpace.paper_positive_sum"
+        },
+        {
+          "module": "ConditionalKernelsPaper.Supports",
+          "name": "NakanoLattices.BooleanNakanoSpace.paper_countable_subfamily"
+        }
+      ],
+      "source": "sections/projective_closure.tex#L46"
+    },
+    {
+      "number": "4.3",
+      "kind": "Lemma",
+      "title": "Covering a finite tuple",
+      "label": "lem:principal-band-for-tuple",
+      "decls": [
+        {
+          "module": "ConditionalKernelsPaper.ParameterBands",
+          "name": "ConditionalKernelsPaper.principalBandForTuple"
+        }
+      ],
+      "source": "sections/projective_closure.tex#L85"
+    },
+    {
+      "number": "4.4",
+      "kind": "Definition",
+      "title": "Exponent and ratio conditions",
+      "label": "def:exponent-ratio-algebra",
+      "decls": [
+        {
+          "module": "NakanoLattices.ParameterBands.RatioAlgebra",
+          "name": "NakanoLattices.BooleanNakanoSpace.parameterRatioAlgebra"
+        },
+        {
+          "module": "NakanoLattices.ParameterBands.RatioAlgebra",
+          "name": "NakanoLattices.BooleanNakanoSpace.exponentCut_mem_parameterRatioAlgebra"
+        }
+      ],
+      "source": "sections/projective_closure.tex#L107"
+    },
+    {
+      "number": "4.5",
+      "kind": "Lemma",
+      "title": "Restrictions and limits",
+      "label": "lem:restrictions-and-ratio-limits",
+      "decls": [
+        {
+          "module": "ConditionalKernelsPaper.ParameterBands",
+          "name": "ConditionalKernelsPaper.ratioLimits"
+        },
+        {
+          "module": "NakanoLattices.ParameterBands.RatioTrace",
+          "name": "NakanoLattices.BooleanNakanoSpace.parameterRatioAlgebra_restrictions"
+        },
+        {
+          "module": "NakanoLattices.ParameterBands.CompleteRatioAlgebra",
+          "name": "NakanoLattices.BooleanNakanoSpace.mem_completeParameterRatioAlgebra_iff_sSup"
+        }
+      ],
+      "source": "sections/projective_closure.tex#L121"
+    },
+    {
+      "number": "4.6",
+      "kind": "Example",
+      "title": "A nonprincipal band",
+      "label": "ex:local",
+      "decls": [
+        {
+          "module": "NakanoLattices.ParameterBands.DisjointSumParameterAlgebras",
+          "name": "NakanoLattices.BooleanNakanoSpace.probabilityDisjointSum_parameterAlgebras"
+        },
+        {
+          "module": "NakanoLattices.ParameterBands.DisjointSumParameterAlgebras",
+          "name": "NakanoLattices.BooleanNakanoSpace.probabilityDisjointSum_parameterAlgebras_strict"
+        },
+        {
+          "module": "ConditionalKernelsPaper.Disjoint",
+          "name": "NakanoLattices.BooleanNakanoSpace.disjoint_projection_sum"
+        },
+        {
+          "module": "ConditionalKernelsPaper.Disjoint",
+          "name": "NakanoLattices.BooleanNakanoSpace.countable_nonzero_projections"
+        },
+        {
+          "module": "ConditionalKernelsPaper.Disjoint",
+          "name": "NakanoLattices.BooleanNakanoSpace.no_common_support"
+        },
+        {
+          "module": "ConditionalKernelsPaper.Disjoint",
+          "name": "NakanoLattices.BooleanNakanoSpace.no_sigmaFinite_on_band"
+        },
+        {
+          "module": "ConditionalKernelsPaper.ComponentAlgebra",
+          "name": "NakanoLattices.BooleanNakanoSpace.paper_component_algebras"
+        },
+        {
+          "module": "ConditionalKernelsPaper.ComponentAlgebra",
+          "name": "NakanoLattices.BooleanNakanoSpace.paper_componentIso"
+        }
+      ],
+      "source": "sections/projective_closure.tex#L174"
+    },
+    {
+      "number": "4.7",
+      "kind": "Lemma",
+      "title": "Component transport",
+      "label": "lem:support-transport",
+      "decls": [
+        {
+          "module": "NakanoLattices.ParameterBands.SupportTransport",
+          "name": "NakanoLattices.BooleanNakanoSpace.supportEventHom_leftOrdContinuous"
+        },
+        {
+          "module": "NakanoLattices.ParameterBands.SupportRatioTransport",
+          "name": "NakanoLattices.BooleanNakanoSpace.supportScalarMap_ratio"
+        },
+        {
+          "module": "NakanoLattices.ParameterBands.SupportExponentTransport",
+          "name": "NakanoLattices.BooleanNakanoSpace.supportScalarMap_exponent"
+        }
+      ],
+      "source": "sections/projective_closure.tex#L209"
+    },
+    {
+      "number": "4.8",
+      "kind": "Proposition",
+      "title": "Product inside a model",
+      "label": "prop:relative-product",
+      "decls": [
+        {
+          "module": "NakanoLattices.ParameterBands.RelativeProductModel",
+          "name": "NakanoLattices.BooleanNakanoSpace.relativeProductModelBallEmbedding_isElementary"
+        },
+        {
+          "module": "NakanoLattices.ParameterBands.RelativeProductAssembly",
+          "name": "NakanoLattices.BooleanNakanoSpace.relativeProductVectors_eq_iff"
+        },
+        {
+          "module": "NakanoLattices.ParameterBands.RelativeProductComponents",
+          "name": "NakanoLattices.BooleanNakanoSpace.relativeProductAnchor_weight"
+        },
+        {
+          "module": "ConditionalKernelsPaper.RelativeProduct",
+          "name": "ConditionalKernelsPaper.relativeProduct"
+        },
+        {
+          "module": "ConditionalKernelsPaper.RelativeProduct",
+          "name": "ConditionalKernelsPaper.relativeVariance"
+        },
+        {
+          "module": "NakanoLattices.ParameterBands.RelativeProductModel",
+          "name": "NakanoLattices.BooleanNakanoSpace.relativeProductModel_models"
+        },
+        {
+          "module": "NakanoLattices.ParameterBands.RelativeProductAssembly",
+          "name": "NakanoLattices.BooleanNakanoSpace.relativeProductVectors_anchor_eq"
+        },
+        {
+          "module": "NakanoLattices.ParameterBands.RelativeProductAssembly",
+          "name": "NakanoLattices.BooleanNakanoSpace.relativeProductVectors_eq_of_disjoint"
+        },
+        {
+          "module": "NakanoLattices.ParameterBands.RelativeProductAssembly",
+          "name": "NakanoLattices.BooleanNakanoSpace.relativeProductVector_modular"
+        },
+        {
+          "module": "NakanoLattices.ParameterBands.RelativeProductComponents",
+          "name": "NakanoLattices.BooleanNakanoSpace.relativeProductEmbedding_supportEvent"
+        },
+        {
+          "module": "NakanoLattices.Conditioning.RelativeProductCoincidence",
+          "name": "NakanoLattices.RelativeGridCompletion.copies_eq_iff"
+        },
+        {
+          "module": "NakanoLattices.Conditioning.RelativeProductMoments",
+          "name": "NakanoLattices.RelativeGridCompletion.mixed_moment"
+        }
+      ],
+      "source": "sections/projective_closure.tex#L259"
+    },
+    {
+      "number": "4.9",
+      "kind": "Lemma",
+      "title": "Returning a small model",
+      "label": "lem:return",
+      "decls": [
+        {
+          "module": "NakanoLattices.ParameterBands.SmallElementaryReturn",
+          "name": "ContinuousLogic.exists_small_elementaryHull_extending_partialMap"
+        },
+        {
+          "module": "NakanoLattices.ParameterBands.SmallElementaryReturn",
+          "name": "ContinuousLogic.exists_small_elementaryHull_return_over_embedding"
+        },
+        {
+          "module": "ConditionalKernelsNondividing.DenseModelReturn",
+          "name": "ConditionalKernelsNondividing.exists_returnEmbedding_of_contained_dense_small_model"
+        }
+      ],
+      "source": "sections/projective_closure.tex#L330"
+    },
+    {
+      "number": "4.10",
+      "kind": "Proposition",
+      "title": "Definable measurable multiples",
+      "label": "prop:definable-measurable-multiples",
+      "decls": [
+        {
+          "module": "NakanoLattices.ParameterBands.DefinableMeasurableProducts",
+          "name": "NakanoLattices.BooleanNakanoSpace.realDefinableClosure_boundedParameterProduct"
+        },
+        {
+          "module": "ConditionalKernelsPaper.Opening",
+          "name": "NakanoLattices.BooleanNakanoSpace.paper_exponent_component"
+        },
+        {
+          "module": "NakanoLattices.ParameterBands.DefinableClosureProducts",
+          "name": "NakanoLattices.BooleanNakanoSpace.realDefinableClosure_eq_closure_boundedParameterProductSums"
+        }
+      ],
+      "source": "sections/projective_closure.tex#L355"
+    },
+    {
+      "number": "4.11",
+      "kind": "Lemma",
+      "title": "Disjoint copy",
+      "label": "lem:disjoint-copy",
+      "decls": [
+        {
+          "module": "NakanoLattices.ParameterBands.DisjointTuple",
+          "name": "NakanoLattices.BooleanNakanoSpace.exists_disjointTuple_over_small_elementaryModel"
+        }
+      ],
+      "source": "sections/projective_closure.tex#L390"
+    },
+    {
+      "number": "4.12",
+      "kind": "Lemma",
+      "title": "Splitting the type",
+      "label": "lem:full-type",
+      "decls": [
+        {
+          "module": "NakanoLattices.ParameterBands.BandDisjointType",
+          "name": "NakanoLattices.BooleanNakanoSpace.parameterizedSameType_iff_parameterBandProjections"
+        }
+      ],
+      "source": "sections/projective_closure.tex#L404"
+    },
+    {
+      "number": "4.13",
+      "kind": "Theorem",
+      "title": "Definable closure",
+      "label": "thm:dcl",
+      "decls": [
+        {
+          "module": "NakanoLattices.ParameterBands.DefinableClosureCriterion",
+          "name": "NakanoLattices.BooleanNakanoSpace.mem_realDefinableClosure_iff_exists_coveringAnchor"
+        },
+        {
+          "module": "NakanoLattices.ParameterBands.DefinableDenominators",
+          "name": "NakanoLattices.BooleanNakanoSpace.supportRatio_cut_mem_of_definableDenominator"
+        },
+        {
+          "module": "NakanoLattices.ParameterBands.DefinableClosureProducts",
+          "name": "NakanoLattices.BooleanNakanoSpace.realDefinableClosure_eq_closure_boundedParameterProductSums"
+        }
+      ],
+      "source": "sections/projective_closure.tex#L431"
+    },
+    {
+      "number": "4.14",
+      "kind": "Corollary",
+      "title": "Adjoining definable vectors",
+      "label": "cor:algebras-after-definable-closure",
+      "decls": [
+        {
+          "module": "NakanoLattices.ParameterBands.BoundedMultipliers",
+          "name": "NakanoLattices.BooleanNakanoSpace.realDefinableClosure_mapsTo_boundedMultiplier"
+        },
+        {
+          "module": "NakanoLattices.ParameterBands.DefinableAlgebraInvariance",
+          "name": "NakanoLattices.BooleanNakanoSpace.parameterRatioAlgebras_realDefinableClosure"
+        },
+        {
+          "module": "NakanoLattices.ConditionalLaws.DefinableLawTrace",
+          "name": "NakanoLattices.BooleanNakanoSpace.supportRatioAlgebra_eq_trace_of_definableAnchor"
+        }
+      ],
+      "source": "sections/projective_closure.tex#L497"
+    },
+    {
+      "number": "5.1",
+      "kind": "Definition",
+      "title": "The anchored law",
+      "label": "def:conditional-distribution",
+      "decls": [
+        {
+          "module": "NakanoLattices.ConditionalLaws.Support",
+          "name": "NakanoLattices.BooleanNakanoSpace.supportConditionalLaw"
+        },
+        {
+          "module": "NakanoLattices.ConditionalLaws.Support",
+          "name": "NakanoLattices.BooleanNakanoSpace.supportConditionalLawIndicator_eventIntegral"
+        }
+      ],
+      "source": "sections/conditional_kernels.tex#L39"
+    },
+    {
+      "number": "5.2",
+      "kind": "Example",
+      "title": "Joint versus marginal laws",
+      "label": "ex:joint",
+      "decls": [
+        {
+          "module": "ConditionalKernelsNondividing.FairBitAnchoredKernels",
+          "name": "ConditionalKernelsNondividing.fairBitNames_conditional_marginals"
+        },
+        {
+          "module": "ConditionalKernelsNondividing.FairBitJointKernels",
+          "name": "ConditionalKernelsNondividing.diagonalBitTuple_law_equalCoordinates"
+        },
+        {
+          "module": "ConditionalKernelsNondividing.FairBitJointKernels",
+          "name": "ConditionalKernelsNondividing.oppositeBitTuple_law_equalCoordinates"
+        },
+        {
+          "module": "ConditionalKernelsNondividing.FairBitNakanoWitnesses",
+          "name": "ConditionalKernelsNondividing.diagonalBitNames_norm_difference"
+        },
+        {
+          "module": "ConditionalKernelsNondividing.FairBitNakanoWitnesses",
+          "name": "ConditionalKernelsNondividing.oppositeBitNames_norm_difference"
+        },
+        {
+          "module": "ConditionalKernelsNondividing.FairBitIntervalSource",
+          "name": "ConditionalKernelsNondividing.fairBitIntervalSource_marginal_kernels_eq"
+        },
+        {
+          "module": "ConditionalKernelsNondividing.FairBitResidualBand",
+          "name": "ConditionalKernelsNondividing.fairBitResidual_supported_and_residual"
+        },
+        {
+          "module": "ConditionalKernelsNondividing.FairBitIntervalSource",
+          "name": "ConditionalKernelsNondividing.fairBitIntervalExponent_hasEssentialRange"
+        },
+        {
+          "module": "ConditionalKernelsPaper.Joint",
+          "name": "ConditionalKernelsNondividing.paper_joint_laws"
+        },
+        {
+          "module": "ConditionalKernelsPaper.Joint",
+          "name": "ConditionalKernelsNondividing.paper_residual_marginals"
+        },
+        {
+          "module": "ConditionalKernelsPaper.Joint",
+          "name": "ConditionalKernelsNondividing.paper_residual_joint"
+        },
+        {
+          "module": "ConditionalKernelsNondividing.FairBitIntervalSource",
+          "name": "ConditionalKernelsNondividing.fairBitIntervalMeasure_atomless"
+        },
+        {
+          "module": "ConditionalKernelsNondividing.FairBitIntervalSource",
+          "name": "ConditionalKernelsNondividing.fairBitIntervalExponent_firstFactor"
+        },
+        {
+          "module": "ConditionalKernelsNondividing.FairBitResidualBand",
+          "name": "ConditionalKernelsNondividing.norm_fairBitResidualBaseName"
+        }
+      ],
+      "source": "sections/conditional_kernels.tex#L92"
+    },
+    {
+      "number": "5.3",
+      "kind": "Proposition",
+      "title": "Reconstruction integral",
+      "label": "prop:modular-integrals-from-distribution",
+      "decls": [
+        {
+          "module": "NakanoLattices.ConditionalLaws.HomogeneousEventIntegral",
+          "name": "NakanoLattices.BooleanNakanoSpace.tupleBorelEventIntegral_split_support"
+        },
+        {
+          "module": "NakanoLattices.ConditionalLaws.HomogeneousEventIntegral",
+          "name": "NakanoLattices.BooleanNakanoSpace.tupleBorelEventIntegral_on_trace_eq_of_sameConditionalLaw"
+        }
+      ],
+      "source": "sections/conditional_kernels.tex#L120"
+    },
+    {
+      "number": "5.4",
+      "kind": "Lemma",
+      "title": "Transport of the law",
+      "label": "lem:conditional-distribution-transport",
+      "decls": [
+        {
+          "module": "NakanoLattices.ConditionalLaws.SupportLawTransport",
+          "name": "NakanoLattices.BooleanNakanoSpace.supportEventHom_map_supportRatioAlgebra"
+        },
+        {
+          "module": "NakanoLattices.ConditionalLaws.ElementaryLawTransport",
+          "name": "NakanoLattices.BooleanNakanoSpace.elementaryEmbedding_supportConditionalLaw_transport"
+        }
+      ],
+      "source": "sections/conditional_kernels.tex#L160"
+    },
+    {
+      "number": "5.5",
+      "kind": "Theorem",
+      "title": "Types in the parameter band",
+      "label": "thm:types-and-conditional-distributions",
+      "decls": [
+        {
+          "module": "NakanoLattices.ConditionalLaws.ConditionalLawTypes",
+          "name": "NakanoLattices.BooleanNakanoSpace.sameSupportLaw_of_parameterizedSameType"
+        },
+        {
+          "module": "NakanoLattices.ConditionalLaws.ConditionalLawTypes",
+          "name": "NakanoLattices.BooleanNakanoSpace.parameterizedSameType_iff_allCoveringAnchorLaws"
+        },
+        {
+          "module": "NakanoLattices.ConditionalLaws.ConditionalLawTypes",
+          "name": "NakanoLattices.BooleanNakanoSpace.parameterizedSameType_iff_exists_generatedCoveringAnchorLaw"
+        },
+        {
+          "module": "ConditionalKernelsPaper.Laws",
+          "name": "NakanoLattices.BooleanNakanoSpace.paper_types_in_band"
+        }
+      ],
+      "source": "sections/conditional_kernels.tex#L208"
+    },
+    {
+      "number": "5.6",
+      "kind": "Example",
+      "title": "An anchor outside definable closure",
+      "label": "ex:positive-element-outside-closure",
+      "decls": [
+        {
+          "module": "ConditionalKernelsNondividing.FairBitNondefinableAnchor",
+          "name": "ConditionalKernelsNondividing.fairBitCoordinates_oneProfile_eq"
+        },
+        {
+          "module": "ConditionalKernelsNondividing.FairBitWeightedLaws",
+          "name": "ConditionalKernelsNondividing.fairBitBadAnchor_ratio_law"
+        },
+        {
+          "module": "ConditionalKernelsNondividing.FairBitWeightedLaws",
+          "name": "ConditionalKernelsNondividing.fairBitBadAnchor_trivial_kernels_ne"
+        },
+        {
+          "module": "ConditionalKernelsNondividing.FairBitNondefinableAnchor",
+          "name": "ConditionalKernelsNondividing.fairBitBadAnchorName_not_definable"
+        },
+        {
+          "module": "ConditionalKernelsNondividing.FairBitWeightedLaws",
+          "name": "ConditionalKernelsNondividing.fairBitBadAnchor_ratio_laws_ne"
+        },
+        {
+          "module": "ConditionalKernelsNondividing.FairBitNondefinableAnchor",
+          "name": "ConditionalKernelsNondividing.fairBitBadAnchor_ae_pos"
+        },
+        {
+          "module": "ConditionalKernelsNondividing.FairBitNondefinableAnchor",
+          "name": "ConditionalKernelsNondividing.fairBitFlipVector_badAnchor_ne"
+        }
+      ],
+      "source": "sections/conditional_kernels.tex#L262"
+    },
+    {
+      "number": "5.7",
+      "kind": "Proposition",
+      "title": "Changing anchors",
+      "label": "prop:change-of-positive-element",
+      "decls": [
+        {
+          "module": "NakanoLattices.ConditionalLaws.DefinableAnchorDensity",
+          "name": "NakanoLattices.BooleanNakanoSpace.booleanConditionalExpectation_changeDefinableAnchors"
+        },
+        {
+          "module": "NakanoLattices.ConditionalLaws.DefinableAnchorLaw",
+          "name": "NakanoLattices.BooleanNakanoSpace.supportConditionalLaw_changeDefinableAnchors"
+        },
+        {
+          "module": "NakanoLattices.ConditionalLaws.DefinableAnchorLaw",
+          "name": "NakanoLattices.BooleanNakanoSpace.supportConditionalLaw_changeDefinableAnchors_newPart"
+        }
+      ],
+      "source": "sections/conditional_kernels.tex#L278"
+    },
+    {
+      "number": "5.8",
+      "kind": "Theorem",
+      "title": "Algebra after adjoining a tuple",
+      "label": "thm:generation",
+      "decls": [
+        {
+          "module": "NakanoLattices.ConditionalLaws.AdjoinedRatioAlgebra",
+          "name": "NakanoLattices.BooleanNakanoSpace.supportRatioAlgebra_union_range"
+        },
+        {
+          "module": "ConditionalKernelsPaper.Adjoin",
+          "name": "NakanoLattices.BooleanNakanoSpace.paper_definable_trace"
+        },
+        {
+          "module": "ConditionalKernelsPaper.Adjoin",
+          "name": "NakanoLattices.BooleanNakanoSpace.paper_adjoined_algebra"
+        }
+      ],
+      "source": "sections/conditional_kernels.tex#L346"
+    },
+    {
+      "number": "5.9",
+      "kind": "Proposition",
+      "title": "Law of the definable hull",
+      "label": "prop:hull-distributions",
+      "decls": [
+        {
+          "module": "NakanoLattices.ConditionalLaws.AdjoinedRatioAlgebra",
+          "name": "NakanoLattices.BooleanNakanoSpace.supportConditionalLaw_agreement_iff_adjoined"
+        },
+        {
+          "module": "NakanoLattices.ConditionalLaws.DefinableLawAgreement",
+          "name": "NakanoLattices.BooleanNakanoSpace.supportConditionalLaw_agreement_changeDefinableAnchors_of_definable"
+        },
+        {
+          "module": "ConditionalKernelsPaper.Laws",
+          "name": "NakanoLattices.BooleanNakanoSpace.paper_law_of_hull"
+        }
+      ],
+      "source": "sections/conditional_kernels.tex#L377"
+    },
+    {
+      "number": "6.1",
+      "kind": "Theorem",
+      "title": "Prescribed conditional distribution",
+      "label": "thm:prescribed-distribution-extension",
+      "decls": [
+        {
+          "module": "NakanoLattices.Nondividing.PrescribedLaw",
+          "name": "NakanoLattices.BooleanNakanoSpace.exists_prescribedConditionalLaw"
+        },
+        {
+          "module": "ConditionalKernelsPaper.Laws",
+          "name": "NakanoLattices.BooleanNakanoSpace.paper_prescribed_law"
+        },
+        {
+          "module": "NakanoLattices.Nondividing.PrescribedLaw",
+          "name": "NakanoLattices.BooleanNakanoSpace.exists_prescribedLaw_over_small_originalModel"
+        }
+      ],
+      "source": "sections/geometric_extensions.tex#L43"
+    },
+    {
+      "number": "6.2",
+      "kind": "Corollary",
+      "title": "Uniqueness of the supported type",
+      "label": "cor:prescribed-distribution-uniqueness",
+      "decls": [
+        {
+          "module": "NakanoLattices.ConditionalLaws.ConditionalLawTypes",
+          "name": "NakanoLattices.BooleanNakanoSpace.parameterizedSameType_of_sameSupportLaw"
+        },
+        {
+          "module": "NakanoLattices.Nondividing.BandLawExtension",
+          "name": "NakanoLattices.BooleanNakanoSpace.bandLawExtension_iff_changeCoveringAnchor"
+        },
+        {
+          "module": "ConditionalKernelsPaper.Laws",
+          "name": "NakanoLattices.BooleanNakanoSpace.paper_supported_unique"
+        }
+      ],
+      "source": "sections/geometric_extensions.tex#L127"
+    },
+    {
+      "number": "6.3",
+      "kind": "Definition",
+      "title": "Geometric extension",
+      "label": "def:band-and-distribution-extension",
+      "decls": [
+        {
+          "module": "NakanoLattices.Nondividing.BandLawExtension",
+          "name": "NakanoLattices.BooleanNakanoSpace.IsBandLawExtension"
+        },
+        {
+          "module": "NakanoLattices.Nondividing.BandLawExtension",
+          "name": "NakanoLattices.BooleanNakanoSpace.lawAgreement_zeroAnchor"
+        },
+        {
+          "module": "ConditionalKernelsPaper.Geometry",
+          "name": "NakanoLattices.BooleanNakanoSpace.PreservesBandAndLaw"
+        },
+        {
+          "module": "ConditionalKernelsPaper.Geometry",
+          "name": "NakanoLattices.BooleanNakanoSpace.PreservesBandAndLaw.realizations"
+        }
+      ],
+      "source": "sections/geometric_extensions.tex#L164"
+    },
+    {
+      "number": "6.4",
+      "kind": "Theorem",
+      "title": "Unique geometric extension",
+      "label": "thm:band-and-distribution-extension",
+      "decls": [
+        {
+          "module": "NakanoLattices.Nondividing.BandLawExtension",
+          "name": "NakanoLattices.BooleanNakanoSpace.exists_unique_bandLawExtension"
+        },
+        {
+          "module": "NakanoLattices.Nondividing.BandLawExtension",
+          "name": "NakanoLattices.BooleanNakanoSpace.exists_unique_bandExtension_of_zero_projection"
+        },
+        {
+          "module": "ConditionalKernelsPaper.Geometry",
+          "name": "NakanoLattices.BooleanNakanoSpace.existsUnique_geometricExtension"
+        }
+      ],
+      "source": "sections/geometric_extensions.tex#L186"
+    },
+    {
+      "number": "6.5",
+      "kind": "Proposition",
+      "title": "Coherence",
+      "label": "prop:coherence",
+      "decls": [
+        {
+          "module": "NakanoLattices.Nondividing.BandLawCoherence",
+          "name": "NakanoLattices.BooleanNakanoSpace.bandLawExtension_sameType_restriction"
+        }
+      ],
+      "source": "sections/geometric_extensions.tex#L227"
+    },
+    {
+      "number": "6.6",
+      "kind": "Proposition",
+      "title": "Equivariance",
+      "label": "prop:equivariance",
+      "decls": [
+        {
+          "module": "NakanoLattices.Nondividing.BandLawCoherence",
+          "name": "NakanoLattices.BooleanNakanoSpace.bandLawExtension_sameType_automorphism_image"
+        }
+      ],
+      "source": "sections/geometric_extensions.tex#L248"
+    },
+    {
+      "number": "7.1",
+      "kind": "Proposition",
+      "title": "Global extension",
+      "label": "prop:global",
+      "decls": [
+        {
+          "module": "NakanoLattices.Nondividing.GlobalBandLaw",
+          "name": "NakanoLattices.BooleanNakanoSpace.exists_invariant_globalBandLawType"
+        },
+        {
+          "module": "NakanoLattices.Nondividing.GlobalBandLaw",
+          "name": "NakanoLattices.BooleanNakanoSpace.HasBandLawRestrictions"
+        }
+      ],
+      "source": "sections/nondividing.tex#L8"
+    },
+    {
+      "number": "7.2",
+      "kind": "Lemma",
+      "title": "Extension to imaginary parameters",
+      "label": "lem:imaginary-extension",
+      "decls": [
+        {
+          "module": "NakanoLattices.Nondividing.StableStationarity",
+          "name": "ContinuousLogic.CountableImaginaryFamily.real_globalType_existsUnique_imaginaryExtension"
+        },
+        {
+          "module": "NakanoLattices.Nondividing.StableStationarity",
+          "name": "ContinuousLogic.CountableImaginaryFamily.real_globalType_imaginaryExtension_automorphism"
+        }
+      ],
+      "source": "sections/nondividing.tex#L59"
+    },
+    {
+      "number": "7.3",
+      "kind": "Lemma",
+      "title": "Invariance implies nondividing",
+      "label": "lem:invariant-nd",
+      "decls": [
+        {
+          "module": "NakanoLattices.Nondividing.DividingTests",
+          "name": "ContinuousLogic.CompleteTypeSpace.IsInvariantOver.restriction_passesAmbientFiniteClosedConjunctionTests"
+        },
+        {
+          "module": "NakanoLattices.Nondividing.DividingTests",
+          "name": "ContinuousLogic.CompleteTypeSpace.passesAmbientFiniteClosedConjunctionTests_iff_inExtensions"
+        }
+      ],
+      "source": "sections/nondividing.tex#L79"
+    },
+    {
+      "number": "7.4",
+      "kind": "Lemma",
+      "title": "Nonforking versus nondividing",
+      "label": "lem:nf-nd",
+      "decls": [
+        {
+          "module": "NakanoLattices.Nondividing.StableStationarity",
+          "name": "ContinuousLogic.CountableImaginaryFamily.real_passesAmbientFiniteClosedConjunctionTests_iff_exists_algebraicInvariantExtension"
+        },
+        {
+          "module": "ConditionalKernelsPaper.Stationarity",
+          "name": "ContinuousLogic.CountableImaginaryFamily.paper_nonforking_iff_nondividing"
+        },
+        {
+          "module": "ConditionalKernelsNondividing.UniversalStableNonforking",
+          "name": "ContinuousLogic.CountableImaginaryFamily.doesNotDivide_iff_exists_algebraicInvariantExtension"
+        },
+        {
+          "module": "ConditionalKernelsNondividing.UniversalStableNonforking",
+          "name": "ContinuousLogic.CountableImaginaryFamily.existsUnique_invariantExtension_algebraicClosure"
+        }
+      ],
+      "source": "sections/nondividing.tex#L96"
+    },
+    {
+      "number": "7.5",
+      "kind": "Theorem",
+      "title": "Stationarity from invariance",
+      "label": "thm:bridge",
+      "decls": [
+        {
+          "module": "NakanoLattices.Nondividing.StableStationarity",
+          "name": "ContinuousLogic.CountableImaginaryFamily.real_doesNotDivideOverInExtensions_iff_eq_invariant_restriction"
+        },
+        {
+          "module": "NakanoLattices.Nondividing.StableStationarity",
+          "name": "ContinuousLogic.CountableImaginaryFamily.real_existsUnique_algebraicRestriction_of_invariant"
+        },
+        {
+          "module": "ConditionalKernelsNondividing.GeneralStableRealBridge",
+          "name": "ContinuousLogic.CountableImaginaryFamily.real_existsUnique_global_nonforkingExtension_of_invariant"
+        },
+        {
+          "module": "ConditionalKernelsPaper.Stationarity",
+          "name": "ContinuousLogic.CountableImaginaryFamily.paper_stationarity"
+        }
+      ],
+      "source": "sections/nondividing.tex#L134"
+    },
+    {
+      "number": "7.6",
+      "kind": "Theorem",
+      "title": "Finite tuples and the specified extension",
+      "label": "thm:finite-nondividing",
+      "decls": [
+        {
+          "module": "ConditionalKernelsPaper.Extension",
+          "name": "NakanoLattices.BooleanNakanoSpace.geometricExtension_iff_nondividing"
+        },
+        {
+          "module": "ConditionalKernelsPaper.Extension",
+          "name": "NakanoLattices.BooleanNakanoSpace.paper_definableAnchor"
+        },
+        {
+          "module": "ConditionalKernelsPaper.Extension",
+          "name": "NakanoLattices.BooleanNakanoSpace.paper_zeroProjection"
+        },
+        {
+          "module": "ConditionalKernelsPaper.Extension",
+          "name": "NakanoLattices.BooleanNakanoSpace.paper_unique_nondividing"
+        },
+        {
+          "module": "ConditionalKernelsPaper.Extension",
+          "name": "NakanoLattices.BooleanNakanoSpace.paper_generatedAnchor"
+        }
+      ],
+      "source": "sections/nondividing.tex#L172"
+    },
+    {
+      "number": "7.7",
+      "kind": "Example",
+      "title": "Empty base",
+      "label": "ex:disjoint-from-larger-band",
+      "decls": [
+        {
+          "module": "ConditionalKernelsPaper.Extension",
+          "name": "NakanoLattices.BooleanNakanoSpace.paper_emptyBase"
+        }
+      ],
+      "source": "sections/nondividing.tex#L227"
+    },
+    {
+      "number": "8.1",
+      "kind": "Lemma",
+      "title": "Definable closure on both sides",
+      "label": "lem:ordinary-dcl",
+      "decls": [
+        {
+          "module": "ConditionalKernelsNondividing.DefinableClosureNondividingSupport",
+          "name": "ContinuousLogic.familyDoesNotDivideOverInExtensions_iff_definableClosure_of_small_defining_family"
+        }
+      ],
+      "source": "sections/arbitrary_sets.tex#L11"
+    },
+    {
+      "number": "8.2",
+      "kind": "Theorem",
+      "title": "Small sets",
+      "label": "thm:arbitrary-sets",
+      "decls": [
+        {
+          "module": "NakanoLattices.Nondividing.SmallSets",
+          "name": "NakanoLattices.BooleanNakanoSpace.familyDoesNotDivideOverInExtensions_iff_finiteTupleBandLawConditions_definableClosure"
+        },
+        {
+          "module": "NakanoLattices.Nondividing.SmallSets",
+          "name": "NakanoLattices.BooleanNakanoSpace.finiteTupleBandLawConditions_iff_definableClosure_right"
+        },
+        {
+          "module": "NakanoLattices.Nondividing.SmallSets",
+          "name": "NakanoLattices.BooleanNakanoSpace.familyDoesNotDivideOverInExtensions_iff_finiteTupleBandLawConditions"
+        },
+        {
+          "module": "ConditionalKernelsPaper.SmallSets",
+          "name": "NakanoLattices.BooleanNakanoSpace.paper_family"
+        },
+        {
+          "module": "ConditionalKernelsPaper.SmallSets",
+          "name": "NakanoLattices.BooleanNakanoSpace.paper_smallSets"
+        }
+      ],
+      "source": "sections/arbitrary_sets.tex#L40"
+    },
+    {
+      "number": "8.3",
+      "kind": "Corollary",
+      "title": "Symmetric independence",
+      "label": "cor:symmetric-nondividing",
+      "decls": [
+        {
+          "module": "NakanoLattices.Nondividing.ParameterIndependence",
+          "name": "NakanoLattices.BooleanNakanoSpace.familyDoesNotDivideOverInExtensions_iff_parameterSupport_and_independence"
+        }
+      ],
+      "source": "sections/arbitrary_sets.tex#L69"
+    },
+    {
+      "number": "9.1",
+      "kind": "Proposition",
+      "title": "Definable slices",
+      "label": "prop:slice-vector",
+      "decls": [
+        {
+          "module": "NakanoLattices.CanonicalBases.DefinableSlices",
+          "name": "NakanoLattices.BooleanNakanoSpace.conditionalSlice_mem_realDefinableClosure"
+        },
+        {
+          "module": "NakanoLattices.CanonicalBases.DefinableSliceAnchors",
+          "name": "NakanoLattices.BooleanNakanoSpace.conditionalSlice_eq_at_definableAnchor"
+        },
+        {
+          "module": "NakanoLattices.CanonicalBases.ConditionalSlices",
+          "name": "NakanoLattices.BooleanNakanoSpace.conditionalSlice_modular_le"
+        },
+        {
+          "module": "NakanoLattices.CanonicalBases.ConditionalSlices",
+          "name": "NakanoLattices.BooleanNakanoSpace.conditionalSlice_norm_le"
+        }
+      ],
+      "source": "sections/canonical_bases.tex#L30"
+    },
+    {
+      "number": "9.2",
+      "kind": "Proposition",
+      "title": "Naturality of slices",
+      "label": "prop:slice-transport",
+      "decls": [
+        {
+          "module": "NakanoLattices.CanonicalBases.SliceNaturality",
+          "name": "NakanoLattices.BooleanNakanoSpace.conditionalSlice_map_automorphism"
+        },
+        {
+          "module": "NakanoLattices.CanonicalBases.SliceNaturality",
+          "name": "NakanoLattices.BooleanNakanoSpace.conditionalSlice_realDefinableClosure"
+        },
+        {
+          "module": "NakanoLattices.CanonicalBases.SliceNaturality",
+          "name": "NakanoLattices.BooleanNakanoSpace.conditionalSlice_eq_of_singleton_type_eq"
+        }
+      ],
+      "source": "sections/canonical_bases.tex#L78"
+    },
+    {
+      "number": "9.3",
+      "kind": "Theorem",
+      "title": "Nonforking from slices",
+      "label": "thm:slice-criterion",
+      "decls": [
+        {
+          "module": "NakanoLattices.CanonicalBases.SliceCriterion",
+          "name": "NakanoLattices.BooleanNakanoSpace.realizedType_doesNotDivide_iff_latticeTermSlices"
+        },
+        {
+          "module": "NakanoLattices.CanonicalBases.SliceCriterion",
+          "name": "NakanoLattices.BooleanNakanoSpace.realizedType_doesNotDivide_iff_rationalLinearSlices"
+        },
+        {
+          "module": "NakanoLattices.CanonicalBases.SliceCriterion",
+          "name": "NakanoLattices.BooleanNakanoSpace.realizedType_doesNotDivide_iff_identitySlices"
+        },
+        {
+          "module": "ConditionalKernelsPaper.Slices",
+          "name": "NakanoLattices.BooleanNakanoSpace.paper_nonforking_iff_latticeTermSlices"
+        },
+        {
+          "module": "ConditionalKernelsPaper.Slices",
+          "name": "NakanoLattices.BooleanNakanoSpace.paper_nonforking_iff_rationalLinearSlices"
+        },
+        {
+          "module": "ConditionalKernelsPaper.Slices",
+          "name": "NakanoLattices.BooleanNakanoSpace.paper_nonforking_iff_identitySlices"
+        },
+        {
+          "module": "NakanoLattices.CanonicalBases.SliceSupportSum",
+          "name": "NakanoLattices.BooleanNakanoSpace.parameterProjections_eq_iff_coordinateSliceSupport_le"
+        }
+      ],
+      "source": "sections/canonical_bases.tex#L147"
+    },
+    {
+      "number": "9.4",
+      "kind": "Theorem",
+      "title": "Countable real canonical bases",
+      "label": "thm:real-canonical-bases",
+      "decls": [
+        {
+          "module": "NakanoLattices.CanonicalBases.RealSliceBases",
+          "name": "NakanoLattices.BooleanNakanoSpace.realCanonicalBases_fullTerm_and_rationalLinear"
+        },
+        {
+          "module": "NakanoLattices.CanonicalBases.RealSliceBases",
+          "name": "NakanoLattices.BooleanNakanoSpace.isRealCanonicalBase_identitySlices"
+        },
+        {
+          "module": "NakanoLattices.CanonicalBases.SliceFamilies",
+          "name": "NakanoLattices.BooleanNakanoSpace.realDefinableClosure_fullTermSliceParameters_eq_rationalLinear"
+        },
+        {
+          "module": "NakanoLattices.CanonicalBases.ImaginarySliceBases",
+          "name": "NakanoLattices.BooleanNakanoSpace.fullTermSlices_interdefinable_with_canonicalParameters"
+        }
+      ],
+      "source": "sections/canonical_bases.tex#L254"
+    },
+    {
+      "number": "9.5",
+      "kind": "Corollary",
+      "title": "Least real base",
+      "label": "cor:minimal-real-base",
+      "decls": [
+        {
+          "module": "NakanoLattices.CanonicalBases.SmallestRealBase",
+          "name": "NakanoLattices.BooleanNakanoSpace.realizedType_doesNotDivide_over_realSet_iff_sliceClosure_subset"
+        },
+        {
+          "module": "NakanoLattices.CanonicalBases.SmallestRealBase",
+          "name": "NakanoLattices.BooleanNakanoSpace.isLeast_realDefinablyClosed_nondividingBase"
+        },
+        {
+          "module": "NakanoLattices.CanonicalBases.SmallestRealBase",
+          "name": "NakanoLattices.BooleanNakanoSpace.realDefinableClosure_fullTermSlices_eq_zero_of_zero_projection"
+        }
+      ],
+      "source": "sections/canonical_bases.tex#L297"
+    },
+    {
+      "number": "9.6",
+      "kind": "Proposition",
+      "title": "One weighted algebra",
+      "label": "prop:least-base-one-algebra",
+      "decls": [
+        {
+          "module": "NakanoLattices.CanonicalBases.RealBaseAlgebra",
+          "name": "NakanoLattices.BooleanNakanoSpace.realSliceBase_eq_weightedProducts"
+        },
+        {
+          "module": "NakanoLattices.CanonicalBases.RealBaseAlgebra",
+          "name": "NakanoLattices.BooleanNakanoSpace.exists_realSliceVector_of_weightedProduct"
+        },
+        {
+          "module": "ConditionalKernelsPaper.WeightedBase",
+          "name": "NakanoLattices.BooleanNakanoSpace.paper_least_weighted_base"
+        }
+      ],
+      "source": "sections/canonical_bases.tex#L327"
+    },
+    {
+      "number": "9.7",
+      "kind": "Lemma",
+      "title": "Small tuples over a model",
+      "label": "lem:small-tuple-cb",
+      "decls": [
+        {
+          "module": "NakanoLattices.CanonicalBases.SmallTupleSliceBases",
+          "name": "NakanoLattices.BooleanNakanoSpace.existsUnique_smallModel_indexedGlobalExtension_with_fullTermSlices"
+        }
+      ],
+      "source": "sections/canonical_bases.tex#L424"
+    },
+    {
+      "number": "9.8",
+      "kind": "Proposition",
+      "title": "One positive generator",
+      "label": "prop:positive-generator",
+      "decls": [
+        {
+          "module": "NakanoLattices.ParameterBands.PositiveGeneratorIsometry",
+          "name": "NakanoLattices.BooleanNakanoSpace.range_positiveGeneratorIsometry_eq_realDefinableClosure"
+        },
+        {
+          "module": "NakanoLattices.ParameterBands.PositiveGeneratorConverse",
+          "name": "NakanoLattices.BooleanNakanoSpace.positiveGeneratorBallEmbedding_isElementary_iff"
+        },
+        {
+          "module": "NakanoLattices.ParameterBands.PositiveGeneratorElementary",
+          "name": "NakanoLattices.BooleanNakanoSpace.range_positiveGeneratorIsometry_subset_elementaryImage"
+        },
+        {
+          "module": "NakanoLattices.ParameterBands.PositiveGeneratorElementary",
+          "name": "NakanoLattices.BooleanNakanoSpace.mem_range_positiveGeneratorIsometry"
+        },
+        {
+          "module": "NakanoLattices.ParameterBands.PositiveGeneratorIsometry",
+          "name": "NakanoLattices.BooleanNakanoSpace.positiveGeneratorIsometry_modular"
+        }
+      ],
+      "source": "sections/canonical_bases.tex#L474"
+    },
+    {
+      "number": "9.9",
+      "kind": "Proposition",
+      "title": "Exponent regions",
+      "label": "prop:positive-base-regions",
+      "decls": [
+        {
+          "module": "NakanoLattices.CanonicalBases.ExponentRegionBases",
+          "name": "NakanoLattices.BooleanNakanoSpace.positiveSingletonExponentBasesOrderIso"
+        },
+        {
+          "module": "NakanoLattices.CanonicalBases.ActiveExponentBases",
+          "name": "NakanoLattices.BooleanNakanoSpace.realDefinableClosure_fullTermSlices_eq_activeRegion"
+        },
+        {
+          "module": "NakanoLattices.CanonicalBases.ActiveExponentBases",
+          "name": "NakanoLattices.BooleanNakanoSpace.realizedType_doesNotDivide_over_exponentRegion_iff"
+        },
+        {
+          "module": "NakanoLattices.CanonicalBases.ActiveExponentBases",
+          "name": "NakanoLattices.BooleanNakanoSpace.activeExponentComponent_interdefinable_with_canonicalParameters"
+        }
+      ],
+      "source": "sections/canonical_bases.tex#L530"
+    },
+    {
+      "number": "9.10",
+      "kind": "Example",
+      "title": "Diffuse one-generator example",
+      "label": "ex:diffuse-positive-base",
+      "decls": [
+        {
+          "module": "ConditionalKernelsPaper.Diffuse",
+          "name": "NakanoLattices.NormalizedLebesgueProduct.halfVector_leastRealBase"
+        },
+        {
+          "module": "ConditionalKernelsPaper.Diffuse",
+          "name": "NakanoLattices.NormalizedLebesgueProduct.halfVector_image_nonalgebraic_over_unit"
+        },
+        {
+          "module": "NakanoLattices.CanonicalBases.NormalizedLebesgueCopies",
+          "name": "NakanoLattices.NormalizedLebesgueProduct.norm_halfCopy_sub_lowerBound"
+        },
+        {
+          "module": "NakanoLattices.CanonicalBases.NormalizedLebesgueRegionModels",
+          "name": "NakanoLattices.NormalizedLebesgueProduct.imageCylinderDefinableBase_models_iff"
+        },
+        {
+          "module": "NakanoLattices.CanonicalBases.NormalizedLebesgueCopies",
+          "name": "NakanoLattices.NormalizedLebesgueProduct.cutModular_halfCopy_sub"
+        },
+        {
+          "module": "NakanoLattices.CanonicalBases.NormalizedLebesgueCopies",
+          "name": "NakanoLattices.NormalizedLebesgueProduct.halfVector_zero_of_null"
+        },
+        {
+          "module": "NakanoLattices.CanonicalBases.NormalizedLebesgueCopies",
+          "name": "NakanoLattices.NormalizedLebesgueProduct.halfCopy_profiles_eq_original"
+        },
+        {
+          "module": "NakanoLattices.CanonicalBases.NormalizedLebesgueQuantiles",
+          "name": "NakanoLattices.NormalizedLebesgueProduct.halfVector_sliceAtProductUnit"
+        },
+        {
+          "module": "NakanoLattices.CanonicalBases.NormalizedLebesgueQuantiles",
+          "name": "NakanoLattices.NormalizedLebesgueProduct.rectangle_probability_half"
+        },
+        {
+          "module": "NakanoLattices.CanonicalBases.NormalizedLebesgueQuantiles",
+          "name": "NakanoLattices.NormalizedLebesgueProduct.rectangle_probability_zero_add_one"
+        },
+        {
+          "module": "NakanoLattices.CanonicalBases.NormalizedLebesgueQuantiles",
+          "name": "NakanoLattices.NormalizedLebesgueProduct.halfEvent_cylinder_mass"
+        },
+        {
+          "module": "ConditionalKernelsPaper.Diffuse",
+          "name": "NakanoLattices.NormalizedLebesgueProduct.halfVector_monster_slices"
+        },
+        {
+          "module": "ConditionalKernelsPaper.Bernoulli",
+          "name": "NakanoLattices.paper_indicator_law"
+        },
+        {
+          "module": "ConditionalKernelsPaper.Diffuse",
+          "name": "NakanoLattices.BooleanNakanoSpace.paper_singleton_slice"
+        },
+        {
+          "module": "NakanoLattices.Conditioning.IndicatorQuantiles",
+          "name": "NakanoLattices.weightOn_mass_of_indicator"
+        },
+        {
+          "module": "NakanoLattices.Conditioning.IndicatorQuantiles",
+          "name": "NakanoLattices.booleanConditionalLowerQuantile_indicator"
+        }
+      ],
+      "source": "sections/canonical_bases.tex#L604"
+    },
+    {
+      "number": "10.1",
+      "kind": "Theorem",
+      "title": "Weak elimination in every model",
+      "label": "thm:weak-ei",
+      "decls": [
+        {
+          "module": "NakanoLattices.MetricImaginaries.WeakElimination",
+          "name": "NakanoLattices.MetricImaginaries.countable_weak_code_all_sorts"
+        },
+        {
+          "module": "NakanoLattices.MetricImaginaries.WeakElimination",
+          "name": "NakanoLattices.MetricImaginaries.weak_elimination"
+        }
+      ],
+      "source": "sections/imaginaries.tex#L21"
+    },
+    {
+      "number": "10.2",
+      "kind": "Proposition",
+      "title": "Failure of full elimination",
+      "label": "prop:no-full-ei",
+      "decls": [
+        {
+          "module": "NakanoLattices.MetricImaginaries.BinaryProductWitness",
+          "name": "NakanoLattices.MetricImaginaries.BinaryProduct.exists_witness"
+        },
+        {
+          "module": "NakanoLattices.MetricImaginaries.PairWeakCode",
+          "name": "NakanoLattices.MetricImaginaries.Unordered.weak_code"
+        },
+        {
+          "module": "NakanoLattices.MetricImaginaries.BinaryProductWitness",
+          "name": "NakanoLattices.MetricImaginaries.BinaryProduct.not_full_elimination"
+        },
+        {
+          "module": "NakanoLattices.MetricImaginaries.BinaryProductRange",
+          "name": "NakanoLattices.MetricImaginaries.BinaryProduct.exponent_distribution"
+        },
+        {
+          "module": "NakanoLattices.MetricImaginaries.BinaryProductLaw",
+          "name": "NakanoLattices.MetricImaginaries.BinaryProduct.positive_open"
+        }
+      ],
+      "source": "sections/imaginaries.tex#L90"
+    },
+    {
+      "number": "A.1",
+      "kind": "Lemma",
+      "title": "Joint Borel evaluation",
+      "label": "lem:joint-borel-values",
+      "decls": [
+        {
+          "module": "NakanoLattices.MeasureAlgebras.IntrinsicJointBorel",
+          "name": "NakanoLattices.intrinsicJointBorel_unique"
+        },
+        {
+          "module": "NakanoLattices.MeasureAlgebras.IntrinsicBorelOperations",
+          "name": "NakanoLattices.intrinsicJointBorelApply_comp"
+        }
+      ],
+      "source": "sections/scalar_descent.tex#L10"
+    },
+    {
+      "number": "A.2",
+      "kind": "Lemma",
+      "title": "Boolean homomorphisms",
+      "label": "lem:boolean-transport",
+      "decls": [
+        {
+          "module": "NakanoLattices.MeasureAlgebras.BooleanScalarTransport",
+          "name": "NakanoLattices.intrinsicScalarMap_jointBorelValue"
+        },
+        {
+          "module": "NakanoLattices.MeasureAlgebras.BooleanScalarTransport",
+          "name": "NakanoLattices.intrinsicScalarMap_jointBorelApply"
+        },
+        {
+          "module": "NakanoFoundations.BooleanOrderIso",
+          "name": "NakanoLattices.intrinsicScalarOrderIsoOfBooleanIso"
+        },
+        {
+          "module": "ConditionalKernelsPaper.Transport",
+          "name": "NakanoLattices.paper_algebra_map"
+        },
+        {
+          "module": "ConditionalKernelsPaper.Transport",
+          "name": "NakanoLattices.paper_subspace_transport"
+        }
+      ],
+      "source": "sections/scalar_descent.tex#L64"
+    }
+  ],
+  "passages": [
+    {
+      "title": "Comparison with a supplied function lattice",
+      "source": "sections/scalar_calculus.tex#L158",
+      "label": "subsec:representations",
+      "decls": [
+        {
+          "module": "ConditionalKernelsPaper.Scalar",
+          "name": "NakanoLattices.paper_cut_order"
+        },
+        {
+          "module": "ConditionalKernelsPaper.Scalar",
+          "name": "NakanoLattices.paper_essential_range"
+        },
+        {
+          "module": "ConditionalKernelsPaper.Scalar",
+          "name": "NakanoLattices.paper_modular"
+        },
+        {
+          "module": "ConditionalKernelsPaper.Scalar",
+          "name": "NakanoLattices.paper_gauge"
+        },
+        {
+          "module": "NakanoLattices.MeasureAlgebras.RationalCutsQuotient",
+          "name": "NakanoLattices.exists_measurable_of_rationalCuts_quotient"
+        },
+        {
+          "module": "NakanoLattices.MeasureAlgebras.BooleanScalarOrder",
+          "name": "NakanoLattices.intrinsicJointBorel_of_coordinate"
+        },
+        {
+          "module": "NakanoLattices.MeasureAlgebras.BooleanScalarOrder",
+          "name": "NakanoLattices.booleanScalarSmul_coordinate"
+        },
+        {
+          "module": "NakanoLattices.MeasureAlgebras.BooleanScalarOrder",
+          "name": "NakanoLattices.booleanScalarAdd_coordinate"
+        },
+        {
+          "module": "NakanoLattices.MeasureAlgebras.BooleanScalarOrder",
+          "name": "NakanoLattices.booleanScalarAbs_coordinate"
+        },
+        {
+          "module": "ConditionalKernelsPaper.Scalar",
+          "name": "NakanoLattices.paper_quotient_onto"
+        }
+      ]
+    },
+    {
+      "title": "Quantifier elimination in the Banach-lattice reduct, Section 2.4, lines 221–228",
+      "source": "sections/scalar_calculus.tex#L179",
+      "label": "subsec:types",
+      "decls": [
+        {
+          "module": "ConditionalKernelsPaper.ReductFormula",
+          "name": "NakanoLattices.NormReduct.positive_qf"
+        },
+        {
+          "module": "ConditionalKernelsPaper.ReductFormula",
+          "name": "NakanoLattices.NormReduct.splitFormula"
+        },
+        {
+          "module": "ConditionalKernelsPaper.ReductFormula",
+          "name": "NakanoLattices.NormReduct.split_value"
+        },
+        {
+          "module": "ConditionalKernelsPaper.ReductBands",
+          "name": "NakanoLattices.NormReduct.halfNorm_strict"
+        },
+        {
+          "module": "ConditionalKernelsPaper.ReductBands",
+          "name": "NakanoLattices.NormReduct.split_bound"
+        },
+        {
+          "module": "ConditionalKernelsPaper.ReductBands",
+          "name": "NakanoLattices.NormReduct.powerFormula"
+        },
+        {
+          "module": "ConditionalKernelsPaper.ReductBands",
+          "name": "NakanoLattices.NormReduct.constant_modular_qf"
+        },
+        {
+          "module": "ConditionalKernelsPaper.ReductExample",
+          "name": "NakanoLattices.MetricImaginaries.BinaryProduct.level_witness"
+        },
+        {
+          "module": "ConditionalKernelsPaper.ReductExample",
+          "name": "NakanoLattices.MetricImaginaries.BinaryProduct.reduct_witnesses"
+        },
+        {
+          "module": "ConditionalKernelsPaper.ReductExample",
+          "name": "NakanoLattices.MetricImaginaries.BinaryProduct.reduct_no_qe"
+        }
+      ]
+    },
+    {
+      "title": "Finite cuts and σ-finite support",
+      "source": "sections/scalar_calculus.tex#L321",
+      "label": "eq:finite-cuts",
+      "decls": [
+        {
+          "module": "NakanoLattices.MeasureAlgebras.BooleanNakanoCompleteness",
+          "name": "NakanoLattices.BooleanNakanoSpace.mass_cut_mul_lowerPower_le_modular"
+        },
+        {
+          "module": "ConditionalKernelsPaper.Scalar",
+          "name": "NakanoLattices.paper_finite_cuts"
+        },
+        {
+          "module": "ConditionalKernelsPaper.Scalar",
+          "name": "NakanoLattices.paper_sigmaFinite_support"
+        }
+      ]
+    },
+    {
+      "title": "Splitting the modular",
+      "source": "sections/scalar_calculus.tex#L327",
+      "label": "eq:modular-splitting",
+      "decls": [
+        {
+          "module": "NakanoLattices.MeasureAlgebras.BooleanNakanoEventPieces",
+          "name": "NakanoLattices.BooleanNakanoSpace.modular_eventProjection"
+        }
+      ]
+    },
+    {
+      "title": "Weighted Bernoulli components, dividing and the common least base in Sections 5–7 and 9",
+      "source": "sections/conditional_kernels.tex#L72",
+      "label": "eq:weighted-components",
+      "decls": [
+        {
+          "module": "ConditionalKernelsPaper.Thresholds",
+          "name": "NakanoLattices.paper_weighted_threshold"
+        },
+        {
+          "module": "ConditionalKernelsPaper.Thresholds",
+          "name": "NakanoLattices.paper_constant_probability"
+        },
+        {
+          "module": "ConditionalKernelsPaper.Columns",
+          "name": "NakanoLattices.NormalizedLebesgueProduct.paper_rectangle_probability"
+        },
+        {
+          "module": "ConditionalKernelsPaper.WeightedProduct",
+          "name": "NakanoLattices.WeightedProduct.tilted_Iic"
+        },
+        {
+          "module": "ConditionalKernelsPaper.WeightedProduct",
+          "name": "NakanoLattices.WeightedProduct.change_of_weight"
+        },
+        {
+          "module": "ConditionalKernelsPaper.WeightedProduct",
+          "name": "NakanoLattices.WeightedProduct.x_factor"
+        },
+        {
+          "module": "ConditionalKernelsPaper.WeightedProduct",
+          "name": "NakanoLattices.WeightedProduct.y_factor"
+        },
+        {
+          "module": "ConditionalKernelsPaper.WeightedModel",
+          "name": "NakanoLattices.WeightedProduct.exponent_range"
+        },
+        {
+          "module": "ConditionalKernelsPaper.WeightedModel",
+          "name": "NakanoLattices.WeightedProduct.anchor_modular"
+        },
+        {
+          "module": "ConditionalKernelsPaper.WeightedModel",
+          "name": "NakanoLattices.WeightedProduct.anchor_full_support"
+        },
+        {
+          "module": "ConditionalKernelsPaper.WeightedModel",
+          "name": "NakanoLattices.WeightedProduct.ratio_event"
+        },
+        {
+          "module": "ConditionalKernelsPaper.WeightedModel",
+          "name": "NakanoLattices.WeightedProduct.ordinary_probabilities"
+        },
+        {
+          "module": "ConditionalKernelsPaper.WeightedModel",
+          "name": "NakanoLattices.WeightedProduct.models"
+        },
+        {
+          "module": "ConditionalKernelsPaper.WeightedModel",
+          "name": "NakanoLattices.WeightedProduct.exists_embedding"
+        },
+        {
+          "module": "ConditionalKernelsPaper.WeightedModel",
+          "name": "NakanoLattices.WeightedProduct.exists_coordinates"
+        },
+        {
+          "module": "ConditionalKernelsPaper.WeightedCoordinates",
+          "name": "NakanoLattices.WeightedProduct.coordinatesOfProduct"
+        },
+        {
+          "module": "ConditionalKernelsPaper.WeightedCoordinates",
+          "name": "NakanoLattices.WeightedProduct.Coordinates.map"
+        },
+        {
+          "module": "ConditionalKernelsPaper.WeightedCoordinates",
+          "name": "NakanoLattices.WeightedProduct.Coordinates.singleton_algebra"
+        },
+        {
+          "module": "ConditionalKernelsPaper.WeightedCoordinates",
+          "name": "NakanoLattices.WeightedProduct.Coordinates.named_le_qx"
+        },
+        {
+          "module": "ConditionalKernelsPaper.WeightedCoordinates",
+          "name": "NakanoLattices.WeightedProduct.Coordinates.x_probability"
+        },
+        {
+          "module": "ConditionalKernelsPaper.WeightedCoordinates",
+          "name": "NakanoLattices.WeightedProduct.Coordinates.half_laws"
+        },
+        {
+          "module": "ConditionalKernelsPaper.WeightedCoordinates",
+          "name": "NakanoLattices.WeightedProduct.Coordinates.extension_laws"
+        },
+        {
+          "module": "ConditionalKernelsPaper.WeightedLaws",
+          "name": "NakanoLattices.BooleanNakanoSpace.component_law_iff"
+        },
+        {
+          "module": "ConditionalKernelsPaper.WeightedLaws",
+          "name": "NakanoLattices.BooleanNakanoSpace.component_active_event"
+        },
+        {
+          "module": "ConditionalKernelsPaper.WeightedTypes",
+          "name": "NakanoLattices.BooleanNakanoSpace.component_type_iff"
+        },
+        {
+          "module": "ConditionalKernelsPaper.WeightedTypes",
+          "name": "NakanoLattices.BooleanNakanoSpace.component_nondividing_iff"
+        },
+        {
+          "module": "ConditionalKernelsPaper.WeightedExample",
+          "name": "NakanoLattices.WeightedProduct.weighted_exponent_component"
+        },
+        {
+          "module": "ConditionalKernelsPaper.WeightedExample",
+          "name": "NakanoLattices.WeightedProduct.weighted_example_dividing"
+        },
+        {
+          "module": "ConditionalKernelsPaper.WeightedExample",
+          "name": "NakanoLattices.WeightedProduct.weighted_example_disjoint"
+        },
+        {
+          "module": "ConditionalKernelsPaper.WeightedExample",
+          "name": "NakanoLattices.WeightedProduct.weighted_slices"
+        },
+        {
+          "module": "ConditionalKernelsPaper.WeightedExample",
+          "name": "NakanoLattices.WeightedProduct.weighted_threshold_types"
+        },
+        {
+          "module": "ConditionalKernelsPaper.WeightedExample",
+          "name": "NakanoLattices.WeightedProduct.weighted_common_least_base"
+        },
+        {
+          "module": "ConditionalKernelsPaper.WeightedExample",
+          "name": "NakanoLattices.WeightedProduct.weighted_canonical_base"
+        }
+      ]
+    },
+    {
+      "title": "Two nonforking extensions in the two-element equality structure, Section 7, line 168",
+      "source": "sections/nondividing.tex#L44",
+      "label": "subsec:stable-nonforking",
+      "decls": [
+        {
+          "module": "ConditionalKernelsPaper.FiniteEquality",
+          "name": "ConditionalKernelsNondividing.equalityOnlySignature"
+        },
+        {
+          "module": "ConditionalKernelsPaper.FiniteEquality",
+          "name": "ConditionalKernelsNondividing.finiteEqualityStructure"
+        },
+        {
+          "module": "ConditionalKernelsPaper.FiniteEquality",
+          "name": "ConditionalKernelsNondividing.equalityPoint_dist"
+        },
+        {
+          "module": "ConditionalKernelsPaper.FiniteEquality",
+          "name": "ConditionalKernelsNondividing.finiteEqualitySwap"
+        },
+        {
+          "module": "ConditionalKernelsPaper.FiniteEquality",
+          "name": "ConditionalKernelsNondividing.finiteEquality_hasStableFormulas"
+        },
+        {
+          "module": "ConditionalKernelsPaper.FiniteEquality",
+          "name": "ConditionalKernelsNondividing.finiteEquality_emptyType_unique"
+        },
+        {
+          "module": "ConditionalKernelsPaper.FiniteEquality",
+          "name": "ConditionalKernelsNondividing.finiteEqualityGlobalTypes_ne"
+        },
+        {
+          "module": "ConditionalKernelsPaper.FiniteEquality",
+          "name": "ConditionalKernelsNondividing.finiteEqualityGlobalTypes_exactly_two"
+        },
+        {
+          "module": "ConditionalKernelsPaper.FiniteEquality",
+          "name": "ConditionalKernelsNondividing.finiteEqualityGlobalType_restrict_empty"
+        },
+        {
+          "module": "ConditionalKernelsPaper.FiniteEquality",
+          "name": "ConditionalKernelsNondividing.finiteEqualityGlobalType_swap"
+        },
+        {
+          "module": "ConditionalKernelsPaper.FiniteEquality",
+          "name": "ConditionalKernelsNondividing.finiteEqualityImaginaryPoint_mem_acl_empty"
+        },
+        {
+          "module": "ConditionalKernelsPaper.FiniteEquality",
+          "name": "ConditionalKernelsNondividing.finiteEquality_nonforking_not_invariant"
+        }
+      ]
+    },
+    {
+      "title": "Constant-exponent Bernoulli extension in Section 6, lines 10–26",
+      "source": "sections/geometric_extensions.tex#L2",
+      "label": "sec:extensions",
+      "decls": [
+        {
+          "module": "ConditionalKernelsPaper.ConstantBernoulli",
+          "name": "NakanoLattices.BooleanNakanoSpace.QuarterMasses"
+        },
+        {
+          "module": "ConditionalKernelsPaper.ConstantBernoulli",
+          "name": "NakanoLattices.BooleanNakanoSpace.exists_quarter_copy"
+        },
+        {
+          "module": "ConditionalKernelsPaper.ConstantBernoulli",
+          "name": "NakanoLattices.BooleanNakanoSpace.exists_constant_bernoulli_pair"
+        },
+        {
+          "module": "ConditionalKernelsPaper.ConstantBernoulli",
+          "name": "NakanoLattices.BooleanNakanoSpace.constant_singleton_algebra"
+        },
+        {
+          "module": "ConditionalKernelsPaper.ConstantBernoulli",
+          "name": "NakanoLattices.BooleanNakanoSpace.constant_bernoulli_atoms"
+        },
+        {
+          "module": "ConditionalKernelsPaper.BernoulliPartition",
+          "name": "NakanoLattices.BernoulliPartition.half_iff_quarters"
+        },
+        {
+          "module": "ConditionalKernelsPaper.ConstantBernoulli",
+          "name": "NakanoLattices.BooleanNakanoSpace.constant_probability_iff_quarters"
+        },
+        {
+          "module": "ConditionalKernelsPaper.ConstantBernoulli",
+          "name": "NakanoLattices.BooleanNakanoSpace.constant_extension_iff_quarters"
+        },
+        {
+          "module": "ConditionalKernelsPaper.ConstantBernoulli",
+          "name": "NakanoLattices.BooleanNakanoSpace.constant_bernoulli_laws"
+        },
+        {
+          "module": "ConditionalKernelsPaper.ConstantBernoulliSlices",
+          "name": "NakanoLattices.BooleanNakanoSpace.constant_bernoulli_types"
+        }
+      ]
+    },
+    {
+      "title": "Constant-exponent slices before and after naming u in Section 9, lines 128–145",
+      "source": "sections/canonical_bases.tex#L2",
+      "label": "sec:canonical-bases",
+      "decls": [
+        {
+          "module": "ConditionalKernelsPaper.WeightedTypes",
+          "name": "NakanoLattices.BooleanNakanoSpace.component_slice_at_anchor"
+        },
+        {
+          "module": "ConditionalKernelsPaper.WeightedLaws",
+          "name": "NakanoLattices.BooleanNakanoSpace.component_slice_named_at"
+        },
+        {
+          "module": "ConditionalKernelsPaper.ConstantBernoulliSlices",
+          "name": "NakanoLattices.BooleanNakanoSpace.constant_bernoulli_slices"
+        },
+        {
+          "module": "ConditionalKernelsPaper.ConstantBernoulliSlices",
+          "name": "NakanoLattices.BooleanNakanoSpace.constant_bernoulli_supports"
+        }
+      ]
+    },
+    {
+      "title": "Moving thresholds over a fixed elementary submodel in Section 9, lines 390–413",
+      "source": "sections/canonical_bases.tex#L383",
+      "label": "eq:canonical-interdefinability",
+      "decls": [
+        {
+          "module": "ConditionalKernelsPaper.Thresholds",
+          "name": "NakanoLattices.paper_integrated_quantile"
+        },
+        {
+          "module": "ConditionalKernelsPaper.Thresholds",
+          "name": "NakanoLattices.paper_indicator_quantile"
+        },
+        {
+          "module": "ConditionalKernelsPaper.Thresholds",
+          "name": "NakanoLattices.BooleanNakanoSpace.paper_bernoulli_slice"
+        },
+        {
+          "module": "ConditionalKernelsPaper.Thresholds",
+          "name": "NakanoLattices.BooleanNakanoSpace.paper_slice_jump"
+        },
+        {
+          "module": "ConditionalKernelsPaper.Thresholds",
+          "name": "NakanoLattices.BooleanNakanoSpace.paper_slice_discontinuous"
+        },
+        {
+          "module": "ConditionalKernelsPaper.Columns",
+          "name": "NakanoLattices.NormalizedLebesgueProduct.paper_uniform_probability"
+        },
+        {
+          "module": "ConditionalKernelsPaper.Thresholds",
+          "name": "NakanoLattices.BooleanNakanoSpace.paper_threshold_limit"
+        },
+        {
+          "module": "ConditionalKernelsPaper.Thresholds",
+          "name": "NakanoLattices.BooleanNakanoSpace.paper_slice_discontinuousWithin"
+        },
+        {
+          "module": "ConditionalKernelsPaper.MovingBase",
+          "name": "NakanoLattices.WeightedProduct.qxInclusion"
+        },
+        {
+          "module": "ConditionalKernelsPaper.MovingBase",
+          "name": "NakanoLattices.WeightedProduct.qx_modular"
+        },
+        {
+          "module": "ConditionalKernelsPaper.MovingBase",
+          "name": "NakanoLattices.WeightedProduct.marginal_models"
+        },
+        {
+          "module": "ConditionalKernelsPaper.MovingBase",
+          "name": "NakanoLattices.WeightedProduct.qxElementary"
+        },
+        {
+          "module": "ConditionalKernelsPaper.MovingBase",
+          "name": "NakanoLattices.WeightedProduct.qxModel"
+        },
+        {
+          "module": "ConditionalKernelsPaper.MovingBase",
+          "name": "NakanoLattices.WeightedProduct.qx_elementary_range"
+        },
+        {
+          "module": "ConditionalKernelsPaper.MovingBase",
+          "name": "NakanoLattices.WeightedProduct.mem_qxModel"
+        },
+        {
+          "module": "ConditionalKernelsPaper.MovingBase",
+          "name": "NakanoLattices.WeightedProduct.anchor_mem_qx"
+        },
+        {
+          "module": "ConditionalKernelsPaper.MovingBase",
+          "name": "NakanoLattices.WeightedProduct.qx_conditioning"
+        },
+        {
+          "module": "ConditionalKernelsPaper.MovingSlices",
+          "name": "NakanoLattices.BooleanNakanoSpace.component_slice_of_mem"
+        },
+        {
+          "module": "ConditionalKernelsPaper.MovingSlices",
+          "name": "NakanoLattices.WeightedProduct.threshold"
+        },
+        {
+          "module": "ConditionalKernelsPaper.MovingSlices",
+          "name": "NakanoLattices.WeightedProduct.threshold_mono"
+        },
+        {
+          "module": "ConditionalKernelsPaper.MovingSlices",
+          "name": "NakanoLattices.WeightedProduct.w"
+        },
+        {
+          "module": "ConditionalKernelsPaper.MovingSlices",
+          "name": "NakanoLattices.WeightedProduct.threshold_vector"
+        },
+        {
+          "module": "ConditionalKernelsPaper.MovingSlices",
+          "name": "NakanoLattices.WeightedProduct.threshold_uniform"
+        },
+        {
+          "module": "ConditionalKernelsPaper.MovingSlices",
+          "name": "NakanoLattices.WeightedProduct.threshold_ratio"
+        },
+        {
+          "module": "ConditionalKernelsPaper.MovingSlices",
+          "name": "NakanoLattices.WeightedProduct.threshold_probability"
+        },
+        {
+          "module": "ConditionalKernelsPaper.MovingSlices",
+          "name": "NakanoLattices.WeightedProduct.threshold_mass_zero"
+        },
+        {
+          "module": "ConditionalKernelsPaper.MovingSlices",
+          "name": "NakanoLattices.WeightedProduct.quantileValue"
+        },
+        {
+          "module": "ConditionalKernelsPaper.MovingSlices",
+          "name": "NakanoLattices.WeightedProduct.threshold_quantile"
+        },
+        {
+          "module": "ConditionalKernelsPaper.MovingSlices",
+          "name": "NakanoLattices.WeightedProduct.threshold_integral"
+        },
+        {
+          "module": "ConditionalKernelsPaper.MovingSlices",
+          "name": "NakanoLattices.WeightedProduct.anchor_norm"
+        },
+        {
+          "module": "ConditionalKernelsPaper.MovingSlices",
+          "name": "NakanoLattices.WeightedProduct.threshold_jump"
+        },
+        {
+          "module": "ConditionalKernelsPaper.MovingSlices",
+          "name": "NakanoLattices.WeightedProduct.threshold_limit"
+        },
+        {
+          "module": "ConditionalKernelsPaper.MovingSlices",
+          "name": "NakanoLattices.WeightedProduct.threshold_discontinuous"
+        },
+        {
+          "module": "ConditionalKernelsPaper.MovingSlices",
+          "name": "NakanoLattices.WeightedProduct.threshold_not_uniform"
+        }
+      ]
+    },
+    {
+      "title": "Identical slices and different types in Section 9, lines 415–422",
+      "source": "sections/canonical_bases.tex#L116",
+      "label": "eq:slice-family",
+      "decls": [
+        {
+          "module": "ConditionalKernelsPaper.ZeroSlices",
+          "name": "NakanoLattices.BooleanNakanoSpace.term_slices_of_same_projection"
+        },
+        {
+          "module": "NakanoLattices.CanonicalBases.SmallestRealBase",
+          "name": "NakanoLattices.BooleanNakanoSpace.fullTermSlice_eq_zero_of_zero_projection"
+        },
+        {
+          "module": "NakanoLattices.CanonicalBases.SmallestRealBase",
+          "name": "NakanoLattices.BooleanNakanoSpace.sameType_over_base_iff_same_emptyType_of_zero_projections"
+        },
+        {
+          "module": "NakanoLattices.CanonicalBases.SmallestRealBase",
+          "name": "NakanoLattices.BooleanNakanoSpace.globalNondividingExtension_invariantOver_empty_of_zero_projection"
+        },
+        {
+          "module": "ConditionalKernelsPaper.ZeroSlices",
+          "name": "NakanoLattices.BooleanNakanoSpace.zero_and_disjoint_slices"
+        },
+        {
+          "module": "ConditionalKernelsPaper.ZeroSlices",
+          "name": "NakanoLattices.BooleanNakanoSpace.exists_disjoint_same_slices"
+        }
+      ]
+    },
+    {
+      "title": "Least real bases and the two-generator example at constant exponent in Section 9, lines 648–654",
+      "source": "sections/canonical_bases.tex#L456",
+      "label": "subsec:exponent-bases",
+      "decls": [
+        {
+          "module": "ConditionalKernelsPaper.ConstantBases",
+          "name": "NakanoLattices.BooleanNakanoSpace.constant_exponent_law"
+        },
+        {
+          "module": "ConditionalKernelsPaper.ConstantBases",
+          "name": "NakanoLattices.BooleanNakanoSpace.constant_singleton_closure"
+        },
+        {
+          "module": "ConditionalKernelsPaper.ConstantBases",
+          "name": "NakanoLattices.BooleanNakanoSpace.constant_closed_bases_iff"
+        },
+        {
+          "module": "ConditionalKernelsPaper.ConstantBases",
+          "name": "NakanoLattices.BooleanNakanoSpace.constant_least_real_base"
+        },
+        {
+          "module": "ConditionalKernelsPaper.IntervalLp",
+          "name": "NakanoLattices.IntervalLp.models"
+        },
+        {
+          "module": "ConditionalKernelsPaper.IntervalLp",
+          "name": "NakanoLattices.IntervalLp.lpEquiv"
+        },
+        {
+          "module": "ConditionalKernelsPaper.IntervalLp",
+          "name": "NakanoLattices.IntervalLp.lpEquiv_abs"
+        },
+        {
+          "module": "ConditionalKernelsPaper.IntervalLp",
+          "name": "NakanoLattices.IntervalLp.lpEquiv_modular"
+        },
+        {
+          "module": "ConditionalKernelsPaper.IntervalLp",
+          "name": "NakanoLattices.IntervalLp.oneLp"
+        },
+        {
+          "module": "ConditionalKernelsPaper.IntervalLp",
+          "name": "NakanoLattices.IntervalLp.timeLp"
+        },
+        {
+          "module": "ConditionalKernelsPaper.IntervalLp",
+          "name": "NakanoLattices.IntervalLp.unit_scalar"
+        },
+        {
+          "module": "ConditionalKernelsPaper.IntervalLp",
+          "name": "NakanoLattices.IntervalLp.time_scalar"
+        },
+        {
+          "module": "ConditionalKernelsPaper.TwoGenerators",
+          "name": "NakanoLattices.IntervalLp.time_ratio"
+        },
+        {
+          "module": "ConditionalKernelsPaper.TwoGenerators",
+          "name": "NakanoLattices.IntervalLp.ratio_cuts_generate"
+        },
+        {
+          "module": "ConditionalKernelsPaper.TwoGenerators",
+          "name": "NakanoLattices.IntervalLp.exists_embedding"
+        },
+        {
+          "module": "ConditionalKernelsPaper.TwoGenerators",
+          "name": "NakanoLattices.IntervalLp.image_eq_definableClosure"
+        }
+      ]
+    },
+    {
+      "title": "Models over localizable measure algebras in Appendix A.3",
+      "source": "sections/scalar_descent.tex#L138",
+      "label": "subsec:algebra-models",
+      "decls": [
+        {
+          "module": "ConditionalKernelsPaper.Model",
+          "name": "NakanoLattices.BooleanNakanoSpace.paper_boolean_model"
+        },
+        {
+          "module": "NakanoLattices.Signatures.BooleanNakanoGuards",
+          "name": "NakanoLattices.BooleanNakanoSpace.originalBallStructure_models_orliczCore"
+        },
+        {
+          "module": "NakanoLattices.Signatures.BooleanNakanoBalls",
+          "name": "NakanoLattices.BooleanNakanoSpace.originalBallStructure_models_logConvexityTheory"
+        },
+        {
+          "module": "NakanoLattices.Signatures.BooleanNakanoPartition",
+          "name": "NakanoLattices.BooleanNakanoSpace.originalBallStructure_models_partitionTheory"
+        },
+        {
+          "module": "NakanoLattices.Signatures.BooleanNakanoRange",
+          "name": "NakanoLattices.BooleanNakanoSpace.originalBallStructure_models_compactContainmentTheory"
+        },
+        {
+          "module": "NakanoLattices.Signatures.BooleanNakanoRange",
+          "name": "NakanoLattices.BooleanNakanoSpace.originalBallStructure_models_compactWindowTheory"
+        },
+        {
+          "module": "NakanoLattices.Signatures.BooleanNakanoFragmentation",
+          "name": "NakanoLattices.BooleanNakanoSpace.originalBallStructure_models_fragmentationTheory"
+        }
+      ]
+    }
+  ]
+}
