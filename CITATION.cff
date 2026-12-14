@@ -5,10 +5,10 @@ title: "Independence and canonical bases in atomless Nakano lattices — Lean ve
 authors:
   - family-names: Poitevin
     given-names: Pedro
-version: "0.1.0"
+version: "0.1.1"
 license: Apache-2.0
 repository-code: "https://github.com/poitevin/conditional-kernels-lean"
-url: "https://github.com/poitevin/conditional-kernels-lean/releases/tag/v0.1.0"
+url: "https://github.com/poitevin/conditional-kernels-lean/releases/tag/v0.1.1"
 keywords:
   - Lean
   - Nakano lattices

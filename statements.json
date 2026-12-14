@@ -1,7 +1,7 @@
 {
   "paper": "Independence and canonical bases in atomless Nakano lattices",
   "sha256": {
-    "main.tex": "39098474ab3c2c71fca56dca141ba105882e0d234d5d08478ebf160215ef2312",
+    "main.tex": "bee8477ed6febe2fcbe91d449b8acf3dc613c402a289616b566697b90eccab92",
     "macros.tex": "aedc04258eb3ce8bbdc344a6ed6294d0ac94d971d778d3c44cd24ac1d127d261",
     "sections/arbitrary_sets.tex": "0d9eb0cc03a6377a45d06bbc235f06e6fa2c636b06044d26ee3e5811bb1574c8",
     "sections/canonical_bases.tex": "db4e04889a6799bfaf4dee99f15f7106941fe89fe87e155b9fb435e21d244790",
@@ -9,15 +9,15 @@
     "sections/conditioning.tex": "6659457d22a7f58b21fbf0c36932a3f33272f2a933cf39871ed361a3ddc530ca",
     "sections/geometric_extensions.tex": "7b0711b6ccf000e1a265f1362cc430dd1c5a5b2c9d181776f0abdd86907cfe45",
     "sections/imaginaries.tex": "811df8962997342f894f79f1c9403d962a50931a821b05e2b8bf33ccb555b04b",
-    "sections/introduction.tex": "f165fb47aba5ec2779672730bd544c28ef760b4efb387f1f7470a364de6dfc69",
+    "sections/introduction.tex": "b62c1d6e58d8f574ed1e12613419dfde2225f60244457393083276b88f9b0649",
     "sections/nondividing.tex": "bace26243430c4cfe06b87a79a50516e27da123d26175b59376fa31d1f87c1a3",
     "sections/projective_closure.tex": "437768d0de1a7093eca507b7e81cfb4a0804c65b2e0b31a4bed26e4deb4b8427",
     "sections/scalar_calculus.tex": "3bb48f2a0a9451513b231389aa2549810f75f1a75c0a4e92c76032914ec624c3",
     "sections/scalar_descent.tex": "b34d6a5b82d752bacde7e124f5704839fa880df6bc5d674cea593a0251678ae6"
   },
   "arxiv_sha256": {
-    "main.tex": "98887902f31c6255c8cb0a853b6654750cf887364ac2ddfb72bac23feabe8cad",
-    "main.bbl": "f39819fb3b4cda114a8b75756653285a027f448ecc76c02bac64326273143d1c",
+    "main.tex": "4e16307b7a7ed543421f9fb472d3fc7a5e712b5b804fbb6d7b581108f4be201e",
+    "main.bbl": "8dd33d869dc9561580bd4a1f20961f40a2d6904eb2de232a559cc17512538f93",
     "latex/author.tex": "3fb80b74d927b950af15752bad4ae004adbf9a8df2c9bcb76b5c6078b08a380e",
     "latex/preamble.tex": "f44d71ae10cd970b26fad09bdf1479cd32522e6375d223ea87516d366dce076f"
   },

@@ -58,7 +58,7 @@ The [fair-bit calculation](ConditionalKernelsPaper/Joint.lean) uses a product wi
 
 ## Release and citation
 
-[CITATION.cff](CITATION.cff) gives the software citation. Use the [versioned release link](https://github.com/poitevin/conditional-kernels-lean/releases/tag/v0.1.0) to cite version 0.1.0. The source archive and checksum can be reproduced locally after verification.
+[CITATION.cff](CITATION.cff) gives the software citation. [Version 0.1.1](https://github.com/poitevin/conditional-kernels-lean/releases/tag/v0.1.1) matches the revised paper with the shorter abstract and the discussion of Example 9.10 on the first page. The TeX checksums include the updated software citation. All Lean sources, dependency versions and paper labels are unchanged from [version 0.1.0](https://github.com/poitevin/conditional-kernels-lean/releases/tag/v0.1.0). The source archive and checksum can be reproduced locally after verification.
 
 ```sh
 python3 tools/pack.py
